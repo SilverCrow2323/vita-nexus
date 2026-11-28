@@ -54,7 +54,7 @@ VitaShell's helper also applies a VStor driver patch for exFAT support and remov
 
 ## Open integration checks
 
-- Identify a supported and stable way to inspect mount-to-block-device mappings on firmware 3.65/YAMT without relying on unverified structure offsets.
+- Implement and validate the read-only, firmware-gated 3.65 mount resolver documented in [PSVITA-3.65-MOUNT-MAPPING.md](PSVITA-3.65-MOUNT-MAPPING.md). The SceIofilemgr offset and private mount-record layout must be checked before use; they are not public stable APIs.
 - Confirm the safe detach/reattach API and failure rollback for each mount target.
 - Confirm the correct USB device helper path and taiHEN lifecycle for the chosen install layout.
 - Confirm whether cable removal is reliably surfaced by sceUdcdGetDeviceState while VStor is active.
