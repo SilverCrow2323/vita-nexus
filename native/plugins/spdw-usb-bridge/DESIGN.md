@@ -1,13 +1,32 @@
 # SPDW USB Bridge — Technical Design
 
+## Product behaviour
+
+SPDW USB Bridge exposes one selected PS Vita storage volume to a PC as a USB Mass Storage disk. It is not Content Manager, MTP browsing, FTP, or a file-transfer wrapper.
+
+The service remains armed in the background. When a data cable is connected, it starts the selected storage export automatically. The Quick Menu also provides manual Connect and Stop controls.
+
 ## Architecture
 
-1. Policy/state machine (portable C) decides whether to start, stop, wait or report an error.
-2. Vita USB adapter polls sceUdcdGetDeviceState, loads the USB device kernel module, configures sceUsbstorVStor and restores MTP on shutdown.
-3. Storage adapter verifies that YAMT-backed ux0: is the SD2Vita device before exporting its raw block device.
-4. QuickMenuReborn adapter exposes AUTO armed, USB status, Connect, Stop and Safe Disconnect.
+1. **Portable policy core:** session state machine, target catalogue and fail-closed validation. No Vita SDK dependencies.
+2. **Vita user adapter:** cable polling, logical mount discovery, filesystem quiescing, MTP coordination and USB Mass Storage lifecycle.
+3. **USB kernel helper:** VitaShell-compatible USB device module and only the kernel patches required by the supported filesystem/firmware combination.
+4. **QuickMenuReborn UI:** a user plugin that presents target selection, AUTO, status, Connect and Stop. QuickMenuReborn does not host kernel plugins; blocking storage work must not run inside widget callbacks.
 
-The state machine has no Vita SDK dependencies. Hardware operations are injected by the adapter.
+The user plugin communicates with the adapter worker through a serialized command queue. If a separate kernel helper is required, the user plugin uses an explicit supported user/kernel interface; the UI itself remains userland.
+
+## Storage target model
+
+The UI selects a logical volume, not a hard-coded block-device string:
+
+- `ux0:` — primary storage; on the initial device profile this should resolve to SD2Vita under YAMT.
+- `uma0:` — secondary storage, if mounted.
+- `imc0:` — internal memory card, if available.
+- `xmc0:` — Sony memory card, if available.
+
+The backing block device is resolved at runtime for every session. Never assume that `ux0:` is SD2Vita solely because the console normally uses YAMT; mount settings can be changed. `ur0:` is excluded from the initial target list.
+
+The USB Mass Storage driver exports a block device, not a Vita pathname. Therefore a logical target must be translated into its physical backing device, then safely detached from Vita filesystem access before export. A target is rejected if its backing device is unknown, it is absent, its filesystem is unsupported, or it cannot be cleanly detached.
 
 ## State model
 
@@ -15,58 +34,53 @@ The state machine has no Vita SDK dependencies. Hardware operations are injected
 - ARMED: automatic mode enabled; waiting for a cable.
 - STARTING: validated start operation is in progress.
 - ACTIVE: USB Mass Storage is running.
-- STOPPING: USB stop and MTP/storage restoration are in progress.
+- STOPPING: USB stop and mount/MTP restoration are in progress.
 - ERROR: operation failed; explicit recovery/retry is required.
 
-The controller produces at most one action per event. Hardware completion is reported as a later event; no blocking USB operation runs inside a Quick Menu callback.
+The controller produces at most one action per event. Hardware operations report completion as later events; no blocking USB operation runs inside a Quick Menu callback.
 
 ## Automatic + manual mode
 
-Default configuration: auto_connect=true, manual_controls=true, storage_target=sd2vita_ux0.
+Default configuration: `auto_connect=true`, `manual_controls=true`, `storage_target=ux0`.
 
-- Cable connected while ARMED -> START.
-- Cable removed while ACTIVE -> STOP.
+- Cable connected while ARMED -> START after target validation and safe detach.
+- Cable removed while ACTIVE -> STOP and restore the mount.
 - Unknown cable state -> never start automatically.
 - USB already active -> never start a second session.
-- Manual CONNECT without cable -> remain ARMED and show "Connect USB cable".
+- Manual CONNECT without cable -> remain armed and show “Connect USB cable”.
 - Manual STOP while ACTIVE -> STOP.
-- STOP failure -> ERROR; never show "Disconnected".
-
-## SD2Vita / YAMT boundary
-
-The expected block-device identifier is sdstor0:gcd-lp-ign-entire, as used by the SD2Vita path in VitaConnectEverywhere. This identifier alone does not prove that it currently backs ux0:.
-
-Before exposing the device, the Vita adapter must confirm that active ux0: is backed by SD2Vita. If the mount cannot be inspected reliably on the running firmware/YAMT combination, startup is refused. The plugin must not edit ur0:tai/config.txt, unload/replace YAMT, permanently redirect ux0:, or fall back to Sony/internal storage.
+- STOP or mount-restore failure -> ERROR; never show “Disconnected”.
 
 ## USB lifecycle
 
 ### Start transaction
 
 1. Confirm Vita model, firmware support and cable presence.
-2. Confirm ux0: is SD2Vita and resolve the exact block device.
-3. Close conflicting storage users and stop MTP using supported APIs.
-4. Load the USB device kernel module and install only required patches.
-5. Set the USB storage descriptor and block-device path.
-6. Start USB Mass Storage.
-7. Report STARTED only after all steps succeed.
+2. Resolve selected logical mount to its current physical block device.
+3. Verify that the resolved device is the selected mount's backing device.
+4. Stop conflicting MTP/USB services and close storage users.
+5. Flush and detach/quiesce the selected filesystem using a verified method.
+6. Load the USB device kernel helper and install only required patches.
+7. Configure the USB storage descriptor and resolved block-device path.
+8. Start USB Mass Storage and report ACTIVE only after success.
 
 ### Stop transaction
 
 1. Stop USB Mass Storage and wait for completion.
 2. Restore MTP.
-3. Unload the USB device kernel module.
-4. Restore the original mount state and verify ux0: is accessible.
+3. Unload the USB device helper and release its hooks.
+4. Reattach/remount the selected volume and verify it is readable.
 5. Report STOPPED only after successful restoration.
 
-If any step fails, retain ERROR and log the failing stage. Never force-unmount a busy filesystem.
+If any step fails, retain ERROR and log the failing stage. Never force-unmount a busy filesystem or start a second export to “recover”.
 
 ## Quick Menu widgets
 
+- Target selector: ux0 / uma0 / imc0 / xmc0; unavailable targets are disabled or omitted.
 - Status: AUTO ARMED, WAITING FOR CABLE, USB ACTIVE, STOPPING or ERROR.
 - AUTO checkbox: enables/disables cable-triggered startup.
 - CONNECT: manual start request.
 - STOP: orderly shutdown.
-- SAFE DISCONNECT: available only while ACTIVE; performs the same verified stop transaction.
 
 Callbacks enqueue commands; they do not execute storage operations synchronously.
 
@@ -75,13 +89,14 @@ Callbacks enqueue commands; they do not execute storage operations synchronously
 Initial target: PS Vita 1000, firmware 3.65 Ensō, YAMT, SD2Vita. Other firmware versions and PSTV are out of scope until tested.
 
 Release gates:
-- Host state-machine tests pass.
+- Host state-machine and target-validation tests pass.
 - VitaSDK compile and link succeed.
 - Quick Menu callbacks do not block or race.
+- Every listed mount resolves correctly under the target YAMT configuration.
 - Start/stop rollback verified on device.
 - PC detects a disk and reads/writes test files.
-- Repeated plug/unplug cycles do not lose ux0:.
+- Repeated plug/unplug cycles do not lose data or mount state.
 - Safe disconnect tested after PC eject and forced cable removal.
-- A backup exists before the first read/write test.
+- A full backup exists before the first read/write test.
 
-The portable tests cover policy only. They do not emulate Vita hardware or certify USB Mass Storage.
+Portable tests cover policy only. They do not emulate Vita hardware or certify USB Mass Storage.
