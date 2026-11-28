@@ -77,5 +77,20 @@ class VitaHomebrewImporterTests(unittest.TestCase):
         self.assertEqual(second["totals"], {"games": 1, "releases": 1})
 
 
+    def test_source_rows_retain_repository_and_dataset_provenance(self):
+        result = merge_catalog(
+            new_catalog(),
+            {"apps.json": [], "psp_apps.json": []},
+            fetched_at="2026-11-28T12:00:00Z",
+        )
+        self.assertEqual(
+            [(row["dataset"], row["url"]) for row in result["sources"]],
+            [
+                ("apps.json", "https://github.com/DrDecki/VitaHomebrewDB"),
+                ("psp_apps.json", "https://github.com/DrDecki/VitaHomebrewDB"),
+            ],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
