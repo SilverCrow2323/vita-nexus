@@ -42,6 +42,8 @@ class NpsCatalogImporterTests(unittest.TestCase):
         text = "header\n" + "\n".join("\t".join(fields) for fields in (eu, us))
         catalog = build_catalog({"PSV_GAMES": text})
 
+        self.assertEqual(catalog["sources"][0]["url"], "https://nopaystation.org/tsv/PSV_GAMES.tsv")
+        self.assertEqual(catalog["sources"][0]["dataset"], "PSV_GAMES")
         self.assertEqual(catalog["totals"], {"games": 1, "releases": 2})
         game = catalog["games"][0]
         self.assertEqual(game["title"], "Example Adventure")
