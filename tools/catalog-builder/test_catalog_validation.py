@@ -222,6 +222,32 @@ class CatalogShapeValidationTests(unittest.TestCase):
         self.assertIs(validate_catalog(data), data)
 
 
+    def test_rejects_non_https_or_ambiguous_source_urls(self):
+        for url in (
+            "http://example.com/feed.tsv",
+            "https:///missing-host",
+            "https://user:pass@example.com/feed.tsv",
+            "https://example.com/feed.tsv#fragment",
+            "https://example.com:bad/feed.tsv",
+        ):
+            with self.subTest(url=url):
+                data = self.valid_catalog()
+                data["sources"][0]["url"] = url
+                with self.assertRaisesRegex(ValueError, "HTTPS"):
+                    validate_catalog(data)
+
+    def test_rejects_casefolded_duplicate_provider_dataset_pairs(self):
+        data = self.valid_catalog()
+        data["sources"].append({
+            "sourceId": "NoPayStation",
+            "dataset": "psv_games",
+            "url": "https://example.com/duplicate.tsv",
+            "recordCount": 0,
+        })
+        with self.assertRaisesRegex(ValueError, "duplicates source dataset"):
+            validate_catalog(data)
+
+
 class CatalogSnapshotDocumentationTests(unittest.TestCase):
     def test_public_snapshot_counts_and_provenance_match_docs(self):
         root = Path(__file__).resolve().parents[2]
@@ -250,33 +276,6 @@ class CatalogSnapshotDocumentationTests(unittest.TestCase):
         roadmap = (root / "docs" / "ROADMAP.md").read_text(encoding="utf-8")
         self.assertIn(f"**{len(games):,} games / {len(releases):,} releases**", roadmap)
         self.assertIn("CATALOG-SNAPSHOT-MANIFEST.md", roadmap)
-
-
-
-    def test_rejects_non_https_or_ambiguous_source_urls(self):
-        for url in (
-            "http://example.com/feed.tsv",
-            "https:///missing-host",
-            "https://user:pass@example.com/feed.tsv",
-            "https://example.com/feed.tsv#fragment",
-            "https://example.com:bad/feed.tsv",
-        ):
-            with self.subTest(url=url):
-                data = self.valid_catalog()
-                data["sources"][0]["url"] = url
-                with self.assertRaisesRegex(ValueError, "HTTPS"):
-                    validate_catalog(data)
-
-    def test_rejects_casefolded_duplicate_provider_dataset_pairs(self):
-        data = self.valid_catalog()
-        data["sources"].append({
-            "sourceId": "NoPayStation",
-            "dataset": "psv_games",
-            "url": "https://example.com/duplicate.tsv",
-            "recordCount": 0,
-        })
-        with self.assertRaisesRegex(ValueError, "duplicates source dataset"):
-            validate_catalog(data)
 
 
 if __name__ == "__main__":
