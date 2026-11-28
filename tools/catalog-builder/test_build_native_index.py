@@ -13,8 +13,8 @@ class NativeIndexBuilderTests(unittest.TestCase):
             "schemaVersion": "1.0.0",
             "generatedAt": "2026-11-18T09:00:00Z",
             "sources": [
-                {"sourceId": "nopaystation", "dataset": "PSV_GAMES", "recordCount": 2},
-                {"sourceId": "nopaystation", "dataset": "PSP_GAMES", "recordCount": 1},
+                {"sourceId": "nopaystation", "dataset": "PSV_GAMES", "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv", "recordCount": 2},
+                {"sourceId": "nopaystation", "dataset": "PSP_GAMES", "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv", "recordCount": 1},
             ],
             "totals": {"games": 1, "releases": 3},
             "games": [{
