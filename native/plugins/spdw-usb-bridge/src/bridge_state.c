@@ -32,6 +32,7 @@ SpdwUsbAction spdw_usb_dispatch(SpdwUsbController *c, SpdwUsbEvent event, int er
     switch (event) {
     case SPDW_USB_EVENT_CABLE_CONNECTED:
         c->cable = SPDW_USB_CABLE_PRESENT;
+        if (c->state == SPDW_USB_STARTING) c->stop_after_start = 0;
         return (c->auto_connect && c->state == SPDW_USB_ARMED) ? request_start(c) : SPDW_USB_ACTION_NONE;
     case SPDW_USB_EVENT_CABLE_DISCONNECTED:
         c->cable = SPDW_USB_CABLE_ABSENT;
