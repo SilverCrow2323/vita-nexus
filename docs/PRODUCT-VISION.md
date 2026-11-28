@@ -80,3 +80,7 @@ A rating is not the same as a ranking. Show vote count, rating source and confid
 ## Definition of success
 
 VITA NEXUS succeeds when a player can open it, discover something worth playing, understand why it was recommended and manage their collection without needing an internet connection.
+
+## Release readiness verification — 2026-11-28
+
+- No Actions run was found for this PR head (`c5a3590`). A separate `build-vpk` run #46179034391 passed on a different commit and is not evidence for this branch. The provenance validator/tests remain unverified by CI on this head; keep the PR non-release-ready until that run exists.
