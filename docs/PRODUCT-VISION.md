@@ -83,4 +83,7 @@ VITA NEXUS succeeds when a player can open it, discover something worth playing,
 
 ## Release readiness verification — 2026-11-28
 
-- No Actions run was found for this PR head (`c5a3590`). A separate `build-vpk` run #46179034391 passed on a different commit and is not evidence for this branch. The provenance validator/tests remain unverified by CI on this head; keep the PR non-release-ready until that run exists.
+- The earlier `validate` run [#46179034373](https://github.com/SilverCrow2323/vita-nexus/actions/runs/46179034373) on commit `23cd754` failed one importer test: the malformed-port error text omitted the required HTTPS diagnostic.
+- The current branch's validator now emits the clean-HTTPS diagnostic for malformed ports, and commit `7d7122a` adds a focused regression test for that exact case.
+- The separate `build-vpk` run [#46179034391](https://github.com/SilverCrow2323/vita-nexus/actions/runs/46179034391) passed on the older `23cd754` commit; it is not evidence that the current branch's validation suite passes.
+- A fresh validation run on the updated head is required before this PR can be considered green. Provenance correctness, native Vita build, catalogue UX and physical Vita testing remain separate release gates.
