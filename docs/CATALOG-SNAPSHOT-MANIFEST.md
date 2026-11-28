@@ -22,13 +22,13 @@
 
 ## Source rows
 
-| Source | Dataset | Fetched at (UTC) | Accepted rows |
-|---|---|---|---:|
-| NoPayStation | `PSV_GAMES` | `2026-11-27T13:49:23Z` | 3,784 |
-| NoPayStation | `PSP_GAMES` | `2026-11-27T13:49:23Z` | 2,459 |
-| NoPayStation | `PSX_GAMES` | `2026-11-27T13:49:23Z` | 1,648 |
-| VitaHomebrewDB | `apps.json` | `2026-11-27T13:49:24Z` | 1,538 |
-| VitaHomebrewDB | `psp_apps.json` | `2026-11-27T13:49:24Z` | 3,163 |
+| Source | Dataset | Source URL | Fetched at (UTC) | Accepted rows |
+|---|---|---|---|---:|
+| NoPayStation | `PSV_GAMES` | `https://nopaystation.org/tsv/PSV_GAMES.tsv` | `2026-11-27T13:49:23Z` | 3,784 |
+| NoPayStation | `PSP_GAMES` | `https://nopaystation.org/tsv/PSP_GAMES.tsv` | `2026-11-27T13:49:23Z` | 2,459 |
+| NoPayStation | `PSX_GAMES` | `https://nopaystation.org/tsv/PSX_GAMES.tsv` | `2026-11-27T13:49:23Z` | 1,648 |
+| VitaHomebrewDB | `apps.json` | `https://github.com/DrDecki/VitaHomebrewDB` | `2026-11-27T13:49:24Z` | 1,538 |
+| VitaHomebrewDB | `psp_apps.json` | `https://github.com/DrDecki/VitaHomebrewDB` | `2026-11-27T13:49:24Z` | 3,163 |
 
 The NPS importer records accepted, deduplicated rows per source dataset and reports malformed rows in its source notes. VitaHomebrewDB rows are normalized to descriptive metadata; the homebrew total above is recalculated from canonical release records.
 
