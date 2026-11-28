@@ -33,6 +33,7 @@ typedef struct {
     int auto_connect;
     int manual_controls;
     int last_error;
+    int stop_after_start;
 } SpdwUsbController;
 
 void spdw_usb_init(SpdwUsbController *controller, int auto_connect, int manual_controls);
