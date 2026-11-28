@@ -236,6 +236,14 @@ class CatalogShapeValidationTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "HTTPS"):
                     validate_catalog(data)
 
+    def test_malformed_port_keeps_the_https_validation_diagnostic(self):
+        data = self.valid_catalog()
+        data["sources"][0]["url"] = "https://example.com:not-a-port/feed.tsv"
+        with self.assertRaisesRegex(
+            ValueError, r"clean HTTPS URL; malformed: Port could not be cast"
+        ):
+            validate_catalog(data)
+
     def test_rejects_casefolded_duplicate_provider_dataset_pairs(self):
         data = self.valid_catalog()
         data["sources"].append({
