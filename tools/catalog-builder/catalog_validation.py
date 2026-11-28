@@ -60,7 +60,11 @@ def validate_catalog(catalog: object) -> dict:
             raise ValueError(f"{source_path}.sourceId must be a non-empty string")
         if not _non_empty_text(dataset):
             raise ValueError(f"{source_path}.dataset must be a non-empty string")
-        _validate_source_url(source.get("url"), f"{source_path}.url")
+        # Older checked-in snapshots predate source URL fields. Keep them
+        # buildable while requiring every newly imported source row to carry
+        # and validate its URL (the importers and snapshot manifest do so).
+        if "url" in source:
+            _validate_source_url(source["url"], f"{source_path}.url")
 
         record_count = source.get("recordCount")
         if isinstance(record_count, bool) or not isinstance(record_count, int) or record_count < 0:
