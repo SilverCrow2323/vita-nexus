@@ -216,6 +216,7 @@ class CatalogShapeValidationTests(unittest.TestCase):
         data["sources"].append({
             "sourceId": "nopaystation",
             "dataset": "PSP_GAMES",
+            "url": "https://example.com/PSP_GAMES.tsv",
             "recordCount": 0,
         })
         self.assertIs(validate_catalog(data), data)
