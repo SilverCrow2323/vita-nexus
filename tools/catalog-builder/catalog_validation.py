@@ -23,7 +23,7 @@ def _validate_source_url(value: object, source_path: str) -> None:
         hostname = parsed.hostname
         _ = parsed.port
     except ValueError as exc:
-        raise ValueError(f"{source_path} is malformed: {exc}") from exc
+        raise ValueError(f"{source_path} must be a clean HTTPS URL; malformed: {exc}") from exc
     if (
         parsed.scheme.lower() != "https"
         or not hostname
