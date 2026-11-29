@@ -65,6 +65,7 @@ class VitaHomebrewImporterTests(unittest.TestCase):
     def test_absolute_artwork_urls_use_the_same_https_validation(self):
         self.assertEqual(source_asset("https://images.example/icon.png", "icons"), "https://images.example/icon.png")
         self.assertEqual(source_asset("https://user@example.com/icon.png", "icons"), "")
+        self.assertEqual(source_asset(r"https://images.example\\icon.png", "icons"), "")
         self.assertEqual(source_asset("https://images.example/icon.png#fragment", "icons"), "")
 
     def test_placeholder_title_id_is_not_presented_as_real_identifier(self):
