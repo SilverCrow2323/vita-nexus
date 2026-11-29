@@ -60,7 +60,7 @@ def safe_int(value: Any) -> int | None:
 
 def safe_https(value: Any) -> str:
     candidate = clean(value)
-    if not candidate or len(candidate) > 2048 or any(ord(char) <= 32 or ord(char) == 127 for char in candidate):
+    if not candidate or len(candidate) > 2048 or "\\" in candidate or any(ord(char) <= 32 or ord(char) == 127 for char in candidate):
         return ""
     try:
         parsed = urlsplit(candidate)
@@ -80,12 +80,12 @@ def safe_https(value: Any) -> str:
 
 
 def source_asset(path: Any, folder: str) -> str:
-    candidate = clean(path).replace("\\", "/")
-    if not candidate:
+    raw = clean(path)
+    if not raw:
         return ""
-    candidate = candidate.lstrip("/")
-    if candidate.lower().startswith("https://"):
-        return safe_https(candidate)
+    if raw.lower().startswith("https://"):
+        return safe_https(raw)
+    candidate = raw.replace("\\", "/").lstrip("/")
     if ".." in candidate.split("/"):
         return ""
     if candidate.startswith(folder + "/"):
