@@ -134,3 +134,10 @@ The native catalog browser now filters the shared offline index by platform and 
 - VitaHomebrewDB project/release links and absolute artwork references are now parsed as URLs rather than accepted by prefix alone.
 - The importer rejects non-HTTPS schemes, missing hosts, user-info, fragments, control/whitespace characters and malformed ports. Relative upstream artwork paths continue to be resolved against the recorded VitaHomebrewDB asset base.
 - Host regression tests cover valid HTTPS, malformed endpoints and credential/fragment rejection. This validates metadata references only; it does not verify the remote project's current release or license.
+
+## Provider URL ambiguity regression — 2026-11-29
+
+- [x] Reject backslashes in absolute HTTPS source URLs instead of normalizing ambiguous URL separators; apply the same rule to absolute artwork URLs.
+- [x] Run the quality gate on Factory feature branches and validate the importer regression on the current PR head.
+- Evidence: [quality run #46281224706](https://github.com/SilverCrow2323/vita-nexus/actions/runs/46281224706) passed on 7e574eb: JSON/schema and catalog validation, VitaHomebrewDB importer, JavaScript syntax, browser catalog tests and native host tests.
+- The checked-in catalog snapshot was not rewritten. Existing legacy source rows without URLs remain accepted; physical Vita/VitaSDK package qualification remains a separate release gate.
