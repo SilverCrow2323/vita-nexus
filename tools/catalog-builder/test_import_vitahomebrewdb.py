@@ -1,6 +1,6 @@
 import unittest
 
-from import_vitahomebrewdb import merge_catalog, normalize_entry
+from import_vitahomebrewdb import merge_catalog, normalize_entry, safe_https, source_asset
 
 
 def new_catalog():
@@ -46,6 +46,26 @@ class VitaHomebrewImporterTests(unittest.TestCase):
         self.assertNotIn("package.zip", serialized)
         self.assertNotIn("BINARY_PAYLOAD", serialized)
         self.assertNotIn("SECRET_HASH", serialized)
+
+
+    def test_source_urls_reject_userinfo_fragments_controls_and_invalid_ports(self):
+        self.assertEqual(safe_https("https://github.com/example/project"), "https://github.com/example/project")
+        for candidate in (
+            "http://github.com/example/project",
+            "https://",
+            "https:///missing-host",
+            "https://user:secret@example.com/project",
+            "https://example.com/project#fragment",
+            "https://example.com:invalid/project",
+            "https://example.com/line\\nbreak",
+        ):
+            with self.subTest(candidate=candidate):
+                self.assertEqual(safe_https(candidate), "")
+
+    def test_absolute_artwork_urls_use_the_same_https_validation(self):
+        self.assertEqual(source_asset("https://images.example/icon.png", "icons"), "https://images.example/icon.png")
+        self.assertEqual(source_asset("https://user@example.com/icon.png", "icons"), "")
+        self.assertEqual(source_asset("https://images.example/icon.png#fragment", "icons"), "")
 
     def test_placeholder_title_id_is_not_presented_as_real_identifier(self):
         game = normalize_entry(
