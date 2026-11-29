@@ -127,3 +127,10 @@ The native Discover screen browses the shared public snapshot offline. CI genera
 ### Native Discover filters
 
 The native catalog browser now filters the shared offline index by platform and alphabetical initial. Multi-platform records match each applicable platform; Triangle cycles All / Vita / PSP / PS1 / Homebrew, L/R cycles A–Z, and Square clears both filters. A free-text virtual keyboard remains a separate future enhancement.
+
+
+## Import URL trust boundary — 2026-11-29
+
+- VitaHomebrewDB project/release links and absolute artwork references are now parsed as URLs rather than accepted by prefix alone.
+- The importer rejects non-HTTPS schemes, missing hosts, user-info, fragments, control/whitespace characters and malformed ports. Relative upstream artwork paths continue to be resolved against the recorded VitaHomebrewDB asset base.
+- Host regression tests cover valid HTTPS, malformed endpoints and credential/fragment rejection. This validates metadata references only; it does not verify the remote project's current release or license.
