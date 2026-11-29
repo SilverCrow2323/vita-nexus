@@ -14,6 +14,7 @@ import sys
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 from typing import Any
 
 
@@ -59,9 +60,23 @@ def safe_int(value: Any) -> int | None:
 
 def safe_https(value: Any) -> str:
     candidate = clean(value)
-    if candidate.startswith("https://") and len(candidate) <= 2048:
-        return candidate
-    return ""
+    if not candidate or len(candidate) > 2048 or any(ord(char) <= 32 or ord(char) == 127 for char in candidate):
+        return ""
+    try:
+        parsed = urlsplit(candidate)
+        hostname = parsed.hostname
+        _ = parsed.port
+    except ValueError:
+        return ""
+    if (
+        parsed.scheme.lower() != "https"
+        or not hostname
+        or parsed.username is not None
+        or parsed.password is not None
+        or parsed.fragment
+    ):
+        return ""
+    return candidate
 
 
 def source_asset(path: Any, folder: str) -> str:
@@ -69,8 +84,8 @@ def source_asset(path: Any, folder: str) -> str:
     if not candidate:
         return ""
     candidate = candidate.lstrip("/")
-    if candidate.startswith("https://"):
-        return candidate if len(candidate) <= 2048 else ""
+    if candidate.lower().startswith("https://"):
+        return safe_https(candidate)
     if ".." in candidate.split("/"):
         return ""
     if candidate.startswith(folder + "/"):
