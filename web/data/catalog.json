@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-29T13:21:12Z",
+  "generatedAt": "2026-11-30T15:23:20Z",
   "sources": [
     {
       "sourceId": "nopaystation",
       "name": "NoPayStation",
       "dataset": "PSV_GAMES",
       "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv",
-      "fetchedAt": "2026-11-29T13:21:11Z",
+      "fetchedAt": "2026-11-30T15:23:19Z",
       "recordCount": 3784,
       "notes": "Metadata-only import; 44 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -16,7 +16,7 @@
       "name": "NoPayStation",
       "dataset": "PSP_GAMES",
       "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv",
-      "fetchedAt": "2026-11-29T13:21:11Z",
+      "fetchedAt": "2026-11-30T15:23:19Z",
       "recordCount": 2459,
       "notes": "Metadata-only import; 4 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -25,7 +25,7 @@
       "name": "NoPayStation",
       "dataset": "PSX_GAMES",
       "url": "https://nopaystation.org/tsv/PSX_GAMES.tsv",
-      "fetchedAt": "2026-11-29T13:21:11Z",
+      "fetchedAt": "2026-11-30T15:23:19Z",
       "recordCount": 1648,
       "notes": "Metadata-only import; 20 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -34,7 +34,7 @@
       "name": "VitaHomebrewDB",
       "dataset": "apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-11-29T13:21:12Z",
+      "fetchedAt": "2026-11-30T15:23:20Z",
       "recordCount": 1538,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     },
@@ -43,7 +43,7 @@
       "name": "VitaHomebrewDB",
       "dataset": "psp_apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-11-29T13:21:12Z",
+      "fetchedAt": "2026-11-30T15:23:20Z",
       "recordCount": 3163,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     }
@@ -10047,7 +10047,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "PSP-Arkfive",
-        "version": "Nightly 2026-11-27",
+        "version": "Nightly 2026-11-30",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -10066,12 +10066,12 @@
           "targetPlatform": "psp",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-11-27",
-          "packageSizeBytes": 347929,
+          "version": "Nightly 2026-11-30",
+          "packageSizeBytes": 348152,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "psp_apps.json",
-          "sourceUpdatedAt": "2026-11-27T16:52:37Z",
+          "sourceUpdatedAt": "2026-11-30T14:06:17Z",
           "sourceItemId": "5070"
         }
       ]
@@ -100345,7 +100345,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "NZP Team",
-        "version": "Nightly 2026-11-26",
+        "version": "Nightly 2026-11-30",
         "categoryCode": "1",
         "requirements": "",
         "changelog": "",
@@ -100366,12 +100366,12 @@
           "targetPlatform": "psp",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-11-26",
-          "packageSizeBytes": 65095684,
+          "version": "Nightly 2026-11-30",
+          "packageSizeBytes": 72939241,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "psp_apps.json",
-          "sourceUpdatedAt": "2026-11-26T19:10:36Z",
+          "sourceUpdatedAt": "2026-11-30T14:07:18Z",
           "sourceItemId": "3967",
           "titleId": "NZPO01089"
         }
@@ -100391,7 +100391,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "NZP Team",
-        "version": "Nightly 2026-11-26",
+        "version": "Nightly 2026-11-30",
         "categoryCode": "2",
         "requirements": "- Data files: extract the data archive to ux0:data/",
         "changelog": "- First Release",
@@ -100410,12 +100410,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-11-26",
-          "packageSizeBytes": 2840867,
+          "version": "Nightly 2026-11-30",
+          "packageSizeBytes": 2870219,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-26T19:11:42Z",
+          "sourceUpdatedAt": "2026-11-30T14:08:28Z",
           "sourceItemId": "4917",
           "titleId": "NZZMBSPTB"
         }
@@ -208885,7 +208885,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
-        "version": "Nightly 2026-11-27",
+        "version": "Nightly 2026-11-30",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
         "changelog": "- First Release.",
@@ -208906,12 +208906,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-11-27",
-          "packageSizeBytes": 27896426,
+          "version": "Nightly 2026-11-30",
+          "packageSizeBytes": 27968681,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-28T01:32:47Z",
+          "sourceUpdatedAt": "2026-11-30T14:05:17Z",
           "sourceItemId": "1157",
           "titleId": "XASH10000"
         }
@@ -377198,7 +377198,7 @@
     }
   ],
   "homebrewImport": {
-    "lastImported": "2026-11-29T13:21:12Z",
+    "lastImported": "2026-11-30T15:23:20Z",
     "recordsAdded": 4701
   }
 }
