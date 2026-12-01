@@ -115,3 +115,12 @@ The canonical snapshot on main was regenerated and validated by [catalog sync ru
 The exact UTF-8 snapshot file web/data/catalog.json has SHA-256 c390114a0f693c09f343e445521fd214384a9711b392295f758e96e07a5d1bbd (Git blob SHA-1 f8172f86f84328d1bdcd297837af77f943ad35b9). Counts are recalculated from canonical JSON records.
 
 The scheduled importer keeps package URLs, license values, checksums and payloads out of the public catalog. This section is regenerated with the snapshot manifest, README and roadmap in the same catalog-sync commit.
+
+
+## 2026-12-01 — canonical source URL policy
+
+Source provenance URLs must use HTTPS, a valid host, no embedded credentials,
+no query string or fragment, and no non-standard port. This keeps the recorded
+source reference stable and avoids accidentally committing token-bearing or
+session-specific feed URLs. Source host ownership and upstream dataset licensing
+remain separately documented; URL shape alone is not proof of authenticity.
