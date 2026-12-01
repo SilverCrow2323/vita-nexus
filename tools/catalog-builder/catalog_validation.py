@@ -7,12 +7,20 @@ Every release must resolve the exact (sourceId, sourceDataset) pair.
 from __future__ import annotations
 
 from urllib.parse import urlsplit
+import re
 
 PLATFORM_BITS = {"psvita": 1, "psp": 2, "ps1": 4, "homebrew": 8}
+IDENTIFIER_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$")
 
 
 def _non_empty_text(value: object) -> bool:
     return isinstance(value, str) and bool(value.strip())
+
+
+def _validate_identity(value: object, field_path: str) -> str:
+    if not isinstance(value, str) or not IDENTIFIER_RE.fullmatch(value):
+        raise ValueError(f"{field_path} must be a clean portable identifier")
+    return value
 
 
 def _validate_source_url(value: object, source_path: str) -> None:
@@ -56,10 +64,8 @@ def validate_catalog(catalog: object) -> dict:
 
         source_id = source.get("sourceId")
         dataset = source.get("dataset")
-        if not _non_empty_text(source_id):
-            raise ValueError(f"{source_path}.sourceId must be a non-empty string")
-        if not _non_empty_text(dataset):
-            raise ValueError(f"{source_path}.dataset must be a non-empty string")
+        source_id = _validate_identity(source_id, f"{source_path}.sourceId")
+        dataset = _validate_identity(dataset, f"{source_path}.dataset")
         # Older checked-in snapshots predate source URL fields. Keep them
         # buildable while requiring every newly imported source row to carry
         # and validate its URL (the importers and snapshot manifest do so).
@@ -94,9 +100,10 @@ def validate_catalog(catalog: object) -> dict:
         game_id = game.get("gameId")
         if not _non_empty_text(game_id):
             raise ValueError(f"{game_path}.gameId must be a non-empty string")
-        if game_id in seen_game_ids:
-            raise ValueError(f"{game_path}.gameId duplicates {game_id!r}")
-        seen_game_ids.add(game_id)
+        game_key = game_id.casefold()
+        if game_key in seen_game_ids:
+            raise ValueError(f"{game_path}.gameId duplicates {game_id!r} (case-insensitive)")
+        seen_game_ids.add(game_key)
 
         title = game.get("title")
         if not _non_empty_text(title):
@@ -116,9 +123,10 @@ def validate_catalog(catalog: object) -> dict:
             release_id = release.get("releaseId")
             if not _non_empty_text(release_id):
                 raise ValueError(f"{release_path}.releaseId must be a non-empty string")
-            if release_id in seen_release_ids:
-                raise ValueError(f"{release_path}.releaseId duplicates {release_id!r}")
-            seen_release_ids.add(release_id)
+            release_key = release_id.casefold()
+            if release_key in seen_release_ids:
+                raise ValueError(f"{release_path}.releaseId duplicates {release_id!r} (case-insensitive)")
+            seen_release_ids.add(release_key)
 
             platform = release.get("platform")
             if not isinstance(platform, str) or platform not in PLATFORM_BITS:
@@ -126,8 +134,8 @@ def validate_catalog(catalog: object) -> dict:
 
             source_id = release.get("sourceId")
             source_dataset = release.get("sourceDataset")
-            if not _non_empty_text(source_id) or not _non_empty_text(source_dataset):
-                raise ValueError(f"{release_path} must declare sourceId and sourceDataset")
+            source_id = _validate_identity(source_id, f"{release_path}.sourceId")
+            source_dataset = _validate_identity(source_dataset, f"{release_path}.sourceDataset")
             if (source_id.strip().casefold(), source_dataset.strip().casefold()) not in source_pairs:
                 raise ValueError(
                     f"{release_path} references unknown source pair "
