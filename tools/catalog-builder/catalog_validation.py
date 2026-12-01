@@ -29,7 +29,7 @@ def _validate_source_url(value: object, source_path: str) -> None:
     try:
         parsed = urlsplit(value)
         hostname = parsed.hostname
-        _ = parsed.port
+        port = parsed.port
     except ValueError as exc:
         raise ValueError(f"{source_path} must be a clean HTTPS URL; malformed: {exc}") from exc
     if (
@@ -38,6 +38,8 @@ def _validate_source_url(value: object, source_path: str) -> None:
         or parsed.username is not None
         or parsed.password is not None
         or parsed.fragment
+        or parsed.query
+        or (port is not None and port != 443)
         or any(ord(char) < 32 or ord(char) == 127 for char in value)
     ):
         raise ValueError(f"{source_path} must use HTTPS with a host and no user-info or fragment")
