@@ -228,6 +228,8 @@ class CatalogShapeValidationTests(unittest.TestCase):
             "https:///missing-host",
             "https://user:pass@example.com/feed.tsv",
             "https://example.com/feed.tsv#fragment",
+            "https://example.com/feed.tsv?token=ambiguous",
+            "https://example.com:8443/feed.tsv",
             "https://example.com:bad/feed.tsv",
         ):
             with self.subTest(url=url):
