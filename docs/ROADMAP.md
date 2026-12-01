@@ -141,3 +141,10 @@ The native catalog browser now filters the shared offline index by platform and 
 - [x] Run the quality gate on Factory feature branches and validate the importer regression on the current PR head.
 - Evidence: [quality run #46281224706](https://github.com/SilverCrow2323/vita-nexus/actions/runs/46281224706) passed on 7e574eb: JSON/schema and catalog validation, VitaHomebrewDB importer, JavaScript syntax, browser catalog tests and native host tests.
 - The checked-in catalog snapshot was not rewritten. Existing legacy source rows without URLs remain accepted; physical Vita/VitaSDK package qualification remains a separate release gate.
+
+## 2026-12-01 — catalog identity integrity
+
+- [x] Require provider IDs and dataset IDs to use clean portable identifier syntax with no whitespace, path separators or control characters.
+- [x] Treat game IDs and release IDs as case-insensitively unique so native/web consumers cannot disagree about identity through casing alone.
+- [x] Add host regressions for malformed provenance identifiers and case-folded game/release collisions.
+- [ ] Keep source attribution tied to the exact provider/dataset pair; validate the updated snapshot and pinned VitaSDK native build before release.
