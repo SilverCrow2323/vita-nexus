@@ -256,6 +256,37 @@ class CatalogShapeValidationTests(unittest.TestCase):
             validate_catalog(data)
 
 
+
+    def test_rejects_nonportable_provenance_identifiers(self):
+        for field, value in (("sourceId", " no-paystation"), ("sourceId", "provider/feed"),
+                             ("dataset", "PSV GAMES"), ("dataset", "PSV_GAMES\\n")):
+            with self.subTest(field=field, value=value):
+                data = self.valid_catalog()
+                data["sources"][0][field] = value
+                with self.assertRaisesRegex(ValueError, "clean portable identifier"):
+                    validate_catalog(data)
+
+    def test_rejects_case_insensitive_game_and_release_identity_collisions(self):
+        data = self.valid_catalog()
+        duplicate_game = json.loads(json.dumps(data["games"][0]))
+        duplicate_game["gameId"] = "TEST-001"
+        with self.assertRaisesRegex(ValueError, "case-insensitive"):
+            validate_catalog({**data, "games": data["games"] + [duplicate_game]})
+
+        data = self.valid_catalog()
+        duplicate_game = {
+            "gameId": "test-002",
+            "title": "Another title",
+            "releases": [{
+                "releaseId": "TEST-001-PSVITA-EU",
+                "platform": "psvita",
+                "sourceId": "nopaystation",
+                "sourceDataset": "PSV_GAMES",
+            }],
+        }
+        with self.assertRaisesRegex(ValueError, "case-insensitive"):
+            validate_catalog({**data, "games": data["games"] + [duplicate_game]})
+
 class CatalogSnapshotDocumentationTests(unittest.TestCase):
     def test_public_snapshot_counts_and_provenance_match_docs(self):
         root = Path(__file__).resolve().parents[2]
