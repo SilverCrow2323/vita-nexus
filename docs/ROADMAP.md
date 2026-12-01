@@ -148,3 +148,11 @@ The native catalog browser now filters the shared offline index by platform and 
 - [x] Treat game IDs and release IDs as case-insensitively unique so native/web consumers cannot disagree about identity through casing alone.
 - [x] Add host regressions for malformed provenance identifiers and case-folded game/release collisions.
 - [ ] Keep source attribution tied to the exact provider/dataset pair; validate the updated snapshot and pinned VitaSDK native build before release.
+
+
+## 2026-12-01 — canonical provenance URL validation
+
+- [x] Reject query-bearing source URLs and non-standard ports in addition to malformed HTTPS URLs, user-info and fragments.
+- [x] Add regression coverage for token-like query strings and non-standard ports.
+- [x] Document the distinction between stable URL shape and actual upstream authenticity/licensing.
+- [ ] Continue source-specific dataset freshness and upstream licensing verification; the catalog remains metadata-only.
