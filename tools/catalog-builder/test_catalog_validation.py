@@ -231,6 +231,8 @@ class CatalogShapeValidationTests(unittest.TestCase):
             "https://example.com/feed.tsv?token=ambiguous",
             "https://example.com:8443/feed.tsv",
             "https://example.com:bad/feed.tsv",
+            r"https://example.com\\evil.test/feed.tsv",
+            r"https://example.com\\@evil.test/feed.tsv",
         ):
             with self.subTest(url=url):
                 data = self.valid_catalog()
