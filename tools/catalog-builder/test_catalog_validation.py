@@ -290,17 +290,19 @@ class CatalogShapeValidationTests(unittest.TestCase):
             validate_catalog({**data, "games": data["games"] + [duplicate_game]})
 
     def test_rejects_embedded_whitespace_and_unicode_format_controls_in_source_urls(self):
-        for url in (
+        urls = (
             "https://example.com/feed with-space.tsv",
-            "https://example.com/feed\\u202e.tsv",
-            "https://example.com/feed\\u200b.tsv",
-            "https://example.com/feed\\n.tsv",
-        ):
-            with self.subTest(url=url):
+            "https://example.com/feed" + chr(0x202e) + ".tsv",
+            "https://example.com/feed" + chr(0x200b) + ".tsv",
+            "https://example.com/feed" + chr(10) + ".tsv",
+        )
+        for url in urls:
+            with self.subTest(url=repr(url)):
                 data = self.valid_catalog()
                 data["sources"][0]["url"] = url
                 with self.assertRaisesRegex(ValueError, "must use HTTPS"):
                     validate_catalog(data)
+
 
 class CatalogSnapshotDocumentationTests(unittest.TestCase):
     def test_public_snapshot_counts_and_provenance_match_docs(self):
