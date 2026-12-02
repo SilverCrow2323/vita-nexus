@@ -41,6 +41,7 @@ def _validate_source_url(value: object, source_path: str) -> None:
         or parsed.fragment
         or parsed.query
         or (port is not None and port != 443)
+        or "\\" in value
         or any(char.isspace() or unicodedata.category(char) in {"Cc", "Cf", "Cs"} for char in value)
     ):
         raise ValueError(f"{source_path} must use HTTPS with a host and no user-info or fragment")
