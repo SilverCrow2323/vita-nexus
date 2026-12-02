@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from urllib.parse import urlsplit
 import re
+import unicodedata
 
 PLATFORM_BITS = {"psvita": 1, "psp": 2, "ps1": 4, "homebrew": 8}
 IDENTIFIER_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$")
@@ -40,7 +41,7 @@ def _validate_source_url(value: object, source_path: str) -> None:
         or parsed.fragment
         or parsed.query
         or (port is not None and port != 443)
-        or any(ord(char) < 32 or ord(char) == 127 for char in value)
+        or any(char.isspace() or unicodedata.category(char) in {"Cc", "Cf", "Cs"} for char in value)
     ):
         raise ValueError(f"{source_path} must use HTTPS with a host and no user-info or fragment")
 
