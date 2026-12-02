@@ -319,5 +319,19 @@ class CatalogSnapshotDocumentationTests(unittest.TestCase):
         self.assertIn("CATALOG-SNAPSHOT-MANIFEST.md", roadmap)
 
 
+    def test_rejects_embedded_whitespace_and_unicode_format_controls_in_source_urls(self):
+        for url in (
+            "https://example.com/feed with-space.tsv",
+            "https://example.com/feed\\u202e.tsv",
+            "https://example.com/feed\\u200b.tsv",
+            "https://example.com/feed\\n.tsv",
+        ):
+            with self.subTest(url=url):
+                data = self.valid_catalog()
+                data["sources"][0]["url"] = url
+                with self.assertRaisesRegex(ValueError, "must use HTTPS"):
+                    validate_catalog(data)
+
+
 if __name__ == "__main__":
     unittest.main()
