@@ -92,26 +92,26 @@ A homebrew release is represented as a `homebrew` catalog release with a separat
 
 The importer deliberately excludes `url`, `data`, `hash`, `hash2`, checksum and package payload fields. Project source and release-page links are retained only as ordinary informational links.
 
-## Latest verified snapshot · 2026-12-01
+## Latest verified snapshot · 2026-12-03
 
-The canonical snapshot on main was regenerated and validated by [catalog sync run #46761368973](https://github.com/SilverCrow2323/vita-nexus/actions/runs/46761368973).
+The canonical snapshot on main was regenerated and validated by [catalog sync run #47030266362](https://github.com/SilverCrow2323/vita-nexus/actions/runs/47030266362).
 
 | Measure | Verified value |
 |---|---:|
 | Schema version | 1.0.0 |
-| Generated at (UTC) | 2026-12-01T22:35:52Z |
+| Generated at (UTC) | 2026-12-03T03:47:08Z |
 | Canonical game records | **9,967** |
 | Release records | **12,592** |
 | Homebrew entries | **4,701** |
 
 | Source dataset | Fetched at (UTC) | Accepted rows |
 |---|---|---:|
-| PSV_GAMES | 2026-12-01T22:35:51Z | 3,784 |
-| PSP_GAMES | 2026-12-01T22:35:51Z | 2,459 |
-| PSX_GAMES | 2026-12-01T22:35:51Z | 1,648 |
-| apps.json | 2026-12-01T22:35:52Z | 1,538 |
-| psp_apps.json | 2026-12-01T22:35:52Z | 3,163 |
+| PSV_GAMES | 2026-12-03T03:47:08Z | 3,784 |
+| PSP_GAMES | 2026-12-03T03:47:08Z | 2,459 |
+| PSX_GAMES | 2026-12-03T03:47:08Z | 1,648 |
+| apps.json | 2026-12-03T03:47:08Z | 1,538 |
+| psp_apps.json | 2026-12-03T03:47:08Z | 3,163 |
 
-The exact UTF-8 snapshot file web/data/catalog.json has SHA-256 8881e9147a7af399836a4c3d197db0ced69e75e3a280556ee6a71e7ca1d7bc5b (Git blob SHA-1 9b662fa060c3e8fce7f1c0494ff98cdf6f936826). Counts are recalculated from canonical JSON records.
+The exact UTF-8 snapshot file web/data/catalog.json has SHA-256 82097e873e5e57a93877e63fe3d42e0a4b865d65962ae5a1bf6975c64d23a830 (Git blob SHA-1 789fee4d4f8aee5981d2a8b7c2b02ad050af7018). Counts are recalculated from canonical JSON records.
 
 The scheduled importer keeps package URLs, license values, checksums and payloads out of the public catalog. This section is regenerated with the snapshot manifest, README and roadmap in the same catalog-sync commit.
