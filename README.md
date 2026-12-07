@@ -66,7 +66,7 @@ The metadata-only catalog build currently contains:
 | Release records | **12,592** |
 | Vita + PSP homebrew entries | **4,701** |
 
-<sub>Snapshot generated at 2026-12-06 13:26:22 UTC (schema 1.0.0). See the [catalog snapshot manifest](docs/CATALOG-SNAPSHOT-MANIFEST.md) for source counts and SHA-256 provenance.</sub>
+<sub>Snapshot generated at 2026-12-07 15:14:07 UTC (schema 1.0.0). See the [catalog snapshot manifest](docs/CATALOG-SNAPSHOT-MANIFEST.md) for source counts and SHA-256 provenance.</sub>
 
 Browse the [catalog interface](web/catalog.html) or inspect the [raw catalog snapshot](web/data/catalog.json).
 

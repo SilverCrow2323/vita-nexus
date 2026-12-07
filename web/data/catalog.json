@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-06T13:26:22Z",
+  "generatedAt": "2026-12-07T15:14:07Z",
   "sources": [
     {
       "sourceId": "nopaystation",
       "name": "NoPayStation",
       "dataset": "PSV_GAMES",
       "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv",
-      "fetchedAt": "2026-12-06T13:26:21Z",
+      "fetchedAt": "2026-12-07T15:14:06Z",
       "recordCount": 3784,
       "notes": "Metadata-only import; 44 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -16,7 +16,7 @@
       "name": "NoPayStation",
       "dataset": "PSP_GAMES",
       "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv",
-      "fetchedAt": "2026-12-06T13:26:21Z",
+      "fetchedAt": "2026-12-07T15:14:06Z",
       "recordCount": 2459,
       "notes": "Metadata-only import; 4 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -25,7 +25,7 @@
       "name": "NoPayStation",
       "dataset": "PSX_GAMES",
       "url": "https://nopaystation.org/tsv/PSX_GAMES.tsv",
-      "fetchedAt": "2026-12-06T13:26:21Z",
+      "fetchedAt": "2026-12-07T15:14:06Z",
       "recordCount": 1648,
       "notes": "Metadata-only import; 20 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -34,7 +34,7 @@
       "name": "VitaHomebrewDB",
       "dataset": "apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-06T13:26:22Z",
+      "fetchedAt": "2026-12-07T15:14:07Z",
       "recordCount": 1538,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     },
@@ -43,7 +43,7 @@
       "name": "VitaHomebrewDB",
       "dataset": "psp_apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-06T13:26:22Z",
+      "fetchedAt": "2026-12-07T15:14:07Z",
       "recordCount": 3163,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     }
@@ -35318,7 +35318,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "m-a-fr",
-        "version": "v.1.1.0",
+        "version": "v.1.2.0",
         "categoryCode": "1",
         "requirements": "",
         "changelog": "- First Release",
@@ -35337,12 +35337,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.1.0",
-          "packageSizeBytes": 23215572,
+          "version": "v.1.2.0",
+          "packageSizeBytes": 23371480,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-11",
+          "sourceUpdatedAt": "2026-12-06T13:37:03Z",
           "sourceItemId": "1792",
           "titleId": "DNEN00001"
         }
@@ -74428,7 +74428,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "deathkiller",
-        "version": "Nightly 2026-12-04 (84c0623)",
+        "version": "Nightly 2026-12-06 (b60953b)",
         "categoryCode": "2",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
         "changelog": "- First Release",
@@ -74447,12 +74447,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-04 (84c0623)",
-          "packageSizeBytes": 9285486,
+          "version": "Nightly 2026-12-06 (b60953b)",
+          "packageSizeBytes": 9362450,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-04T22:41:14Z",
+          "sourceUpdatedAt": "2026-12-06T18:03:33Z",
           "sourceItemId": "4909",
           "titleId": "JAZZ20000"
         }
@@ -81513,11 +81513,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "v.0.1",
-          "packageSizeBytes": 7203061,
+          "packageSizeBytes": 7203097,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-06T07:56:53Z",
+          "sourceUpdatedAt": "2026-12-07T00:26:46Z",
           "sourceItemId": "1452",
           "titleId": "LEGO00001"
         }
@@ -88661,7 +88661,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "xesf",
-        "version": "v.0.10.12",
+        "version": "v.0.10.13",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
         "changelog": "- First Release",
@@ -88680,12 +88680,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.10.12",
-          "packageSizeBytes": 1892630,
+          "version": "v.0.10.13",
+          "packageSizeBytes": 1899700,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-03T04:00:14Z",
+          "sourceUpdatedAt": "2026-12-06T13:38:04Z",
           "sourceItemId": "1758",
           "titleId": "MHRE00001"
         }
@@ -103115,7 +103115,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "danos-x5",
-        "version": "v.0.9.4",
+        "version": "v.0.9.5",
         "categoryCode": "2",
         "requirements": "- Game Data Files: PC",
         "changelog": "- Controls: PS2-style Control Types 1-4 plus Custom. You can now set thumbsticks' dead zone, outer limit and sensitivity, and Joypad Configuration shows a picture of the Vita with each assignment and the touch zones.\n- Anti-Aliasing: the game's Full Screen Anti-Aliasing row in the Display menu now drives 2x and 4x multisampling (off by default).\n- Free look and touch: the right stick aims the race camera (down replaces Look Back). In career free roam the minimap and the ring arms at the top left of the screen are touch zones that are always on.\n- PS2-style bottom bar: Help is shown only on screens where it opens a help text, in-race and free-roam menus show their prompts in the panel's button row, car select shows L1/R1 icons, the button icons are redrawn, and the start screen asks for \"Press START button\".\n- Movies playback improvement: VP6 movie frames are converted to pixels by native NEON code. They are now the default path, and there is no need to convert to H.264 mp4 format.\n- Mods: EU Car Content now also adds the Corsa and Peugeot 106 to the AI opponents' car lists",
@@ -103134,12 +103134,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.9.4",
-          "packageSizeBytes": 12727234,
+          "version": "v.0.9.5",
+          "packageSizeBytes": 12740731,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-03T03:59:13Z",
+          "sourceUpdatedAt": "2026-12-06T13:36:02Z",
           "sourceItemId": "4819",
           "titleId": "NFSU2VITA"
         }
@@ -207476,7 +207476,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "WolffsRoom",
-        "version": "v.1.1.8",
+        "version": "v.1.1.9",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -207495,12 +207495,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.1.8",
-          "packageSizeBytes": 7981723,
+          "version": "v.1.1.9",
+          "packageSizeBytes": 7351172,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-05T13:26:34Z",
+          "sourceUpdatedAt": "2026-12-06T13:35:02Z",
           "sourceItemId": "4986",
           "titleId": "WFFS00042"
         }
@@ -208885,7 +208885,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
-        "version": "Nightly 2026-12-05",
+        "version": "Nightly 2026-12-06",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
         "changelog": "- First Release.",
@@ -208906,12 +208906,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-05",
-          "packageSizeBytes": 27961583,
+          "version": "Nightly 2026-12-06",
+          "packageSizeBytes": 27961739,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-06T00:20:33Z",
+          "sourceUpdatedAt": "2026-12-06T18:02:29Z",
           "sourceItemId": "1157",
           "titleId": "XASH10000"
         }
@@ -377198,7 +377198,7 @@
     }
   ],
   "homebrewImport": {
-    "lastImported": "2026-12-06T13:26:22Z",
+    "lastImported": "2026-12-07T15:14:07Z",
     "recordsAdded": 4701
   }
 }
