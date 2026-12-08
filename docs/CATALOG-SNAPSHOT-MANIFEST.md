@@ -7,10 +7,10 @@
 
 - File: `web/data/catalog.json`
 - Schema version: `1.0.0`
-- Generated at (UTC): `2026-12-07T15:14:07Z`
-- SHA-256: `c5a23e889a0c17a309779c841f7d2605c8c52c91bdaf3929891db2b180d97c37`
-- Git blob SHA-1: `f4f4768465f885cd9e488522e523808ab589fae5`
-- Import workflow: [#47851493906](https://github.com/SilverCrow2323/vita-nexus/actions/runs/47851493906)
+- Generated at (UTC): `2026-12-08T15:28:49Z`
+- SHA-256: `97f8f1368fe9ce74d3767e4ad61dc7be3161301790290d197fcb509310d226fc`
+- Git blob SHA-1: `2018d05fc3135505eaaa277a77c743b927a1be1a`
+- Import workflow: [#48094011745](https://github.com/SilverCrow2323/vita-nexus/actions/runs/48094011745)
 
 ## Canonical counts
 
@@ -24,11 +24,11 @@
 
 | Source | Dataset | Fetched at (UTC) | Accepted rows |
 |---|---|---|---:|
-| NoPayStation | `PSV_GAMES` | `2026-12-07T15:14:06Z` | 3,784 |
-| NoPayStation | `PSP_GAMES` | `2026-12-07T15:14:06Z` | 2,459 |
-| NoPayStation | `PSX_GAMES` | `2026-12-07T15:14:06Z` | 1,648 |
-| VitaHomebrewDB | `apps.json` | `2026-12-07T15:14:07Z` | 1,538 |
-| VitaHomebrewDB | `psp_apps.json` | `2026-12-07T15:14:07Z` | 3,163 |
+| NoPayStation | `PSV_GAMES` | `2026-12-08T15:28:46Z` | 3,784 |
+| NoPayStation | `PSP_GAMES` | `2026-12-08T15:28:46Z` | 2,459 |
+| NoPayStation | `PSX_GAMES` | `2026-12-08T15:28:46Z` | 1,648 |
+| VitaHomebrewDB | `apps.json` | `2026-12-08T15:28:49Z` | 1,538 |
+| VitaHomebrewDB | `psp_apps.json` | `2026-12-08T15:28:49Z` | 3,163 |
 
 The NPS importer records accepted, deduplicated rows per source dataset and reports malformed rows in its source notes. VitaHomebrewDB rows are normalized to descriptive metadata; the homebrew total above is recalculated from canonical release records.
 

@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-07T15:14:07Z",
+  "generatedAt": "2026-12-08T15:28:49Z",
   "sources": [
     {
       "sourceId": "nopaystation",
       "name": "NoPayStation",
       "dataset": "PSV_GAMES",
       "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv",
-      "fetchedAt": "2026-12-07T15:14:06Z",
+      "fetchedAt": "2026-12-08T15:28:46Z",
       "recordCount": 3784,
       "notes": "Metadata-only import; 44 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -16,7 +16,7 @@
       "name": "NoPayStation",
       "dataset": "PSP_GAMES",
       "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv",
-      "fetchedAt": "2026-12-07T15:14:06Z",
+      "fetchedAt": "2026-12-08T15:28:46Z",
       "recordCount": 2459,
       "notes": "Metadata-only import; 4 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -25,7 +25,7 @@
       "name": "NoPayStation",
       "dataset": "PSX_GAMES",
       "url": "https://nopaystation.org/tsv/PSX_GAMES.tsv",
-      "fetchedAt": "2026-12-07T15:14:06Z",
+      "fetchedAt": "2026-12-08T15:28:46Z",
       "recordCount": 1648,
       "notes": "Metadata-only import; 20 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -34,7 +34,7 @@
       "name": "VitaHomebrewDB",
       "dataset": "apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-07T15:14:07Z",
+      "fetchedAt": "2026-12-08T15:28:49Z",
       "recordCount": 1538,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     },
@@ -43,7 +43,7 @@
       "name": "VitaHomebrewDB",
       "dataset": "psp_apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-07T15:14:07Z",
+      "fetchedAt": "2026-12-08T15:28:49Z",
       "recordCount": 3163,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     }
@@ -10047,7 +10047,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "PSP-Arkfive",
-        "version": "Nightly 2026-12-06",
+        "version": "Nightly 2026-12-08",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -10066,12 +10066,12 @@
           "targetPlatform": "psp",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-06",
-          "packageSizeBytes": 354275,
+          "version": "Nightly 2026-12-08",
+          "packageSizeBytes": 354109,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "psp_apps.json",
-          "sourceUpdatedAt": "2026-12-06T07:57:54Z",
+          "sourceUpdatedAt": "2026-12-08T04:31:22Z",
           "sourceItemId": "5070"
         }
       ]
@@ -14298,7 +14298,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Rinnegatamante",
-        "version": "v.1.2",
+        "version": "v.1.3",
         "categoryCode": "2",
         "requirements": "- Game Data Files: your own copy of Battle for Bikini Bottom",
         "changelog": "- First Release",
@@ -14317,12 +14317,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.2",
-          "packageSizeBytes": 4458754,
+          "version": "v.1.3",
+          "packageSizeBytes": 4459352,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-27T14:00:31Z",
+          "sourceUpdatedAt": "2026-12-07T15:33:52Z",
           "sourceItemId": "4882",
           "titleId": "BBVT00002"
         }
@@ -62313,7 +62313,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "joaopedr00000",
-        "version": "v.0.3.8",
+        "version": "v.0.3.9",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -62332,12 +62332,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.3.8",
-          "packageSizeBytes": 13255918,
+          "version": "v.0.3.9",
+          "packageSizeBytes": 13260556,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-30T15:35:32Z",
+          "sourceUpdatedAt": "2026-12-07T15:29:43Z",
           "sourceItemId": "5090",
           "titleId": "GREENVITA"
         }
@@ -64904,7 +64904,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Asukate",
-        "version": "v.0.6.2-alpha",
+        "version": "v.0.7.0-alpha",
         "categoryCode": "5",
         "requirements": "- libshacccg.suprx",
         "changelog": "- First Release",
@@ -64923,12 +64923,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.6.2-alpha",
-          "packageSizeBytes": 31072439,
+          "version": "v.0.7.0-alpha",
+          "packageSizeBytes": 43101054,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-30T15:52:57Z",
+          "sourceUpdatedAt": "2026-12-07T15:38:55Z",
           "sourceItemId": "1678",
           "titleId": "HARDRPG01"
         }
@@ -70250,7 +70250,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "xesf",
-        "version": "v.0.5.0",
+        "version": "v.0.6.1",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
         "changelog": "- First Release",
@@ -70269,12 +70269,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.5.0",
-          "packageSizeBytes": 461672,
+          "version": "v.0.6.1",
+          "packageSizeBytes": 463761,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-04T05:21:40Z",
+          "sourceUpdatedAt": "2026-12-07T15:37:54Z",
           "sourceItemId": "1749",
           "titleId": "IGNT00001"
         }
@@ -71745,7 +71745,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "MetalSyntax",
-        "version": "v.1.0.3",
+        "version": "v.1.0.4",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- fd_fix.skprx in ur0:tai\n- Game Data Files: Inotia 3 in ux0:data/inotia3",
         "changelog": "- First Release",
@@ -71764,12 +71764,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.0.3",
-          "packageSizeBytes": 1141562,
+          "version": "v.1.0.4",
+          "packageSizeBytes": 1641679,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-11T21:05:52Z",
+          "sourceUpdatedAt": "2026-12-07T15:41:57Z",
           "sourceItemId": "1505",
           "titleId": "INOTIA3PV"
         }
@@ -74428,7 +74428,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "deathkiller",
-        "version": "Nightly 2026-12-06 (b60953b)",
+        "version": "Nightly 2026-12-08 (6592705)",
         "categoryCode": "2",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
         "changelog": "- First Release",
@@ -74447,12 +74447,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-06 (b60953b)",
-          "packageSizeBytes": 9362450,
+          "version": "Nightly 2026-12-08 (6592705)",
+          "packageSizeBytes": 9372144,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-06T18:03:33Z",
+          "sourceUpdatedAt": "2026-12-08T04:32:26Z",
           "sourceItemId": "4909",
           "titleId": "JAZZ20000"
         }
@@ -77999,7 +77999,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "ggdrn",
-        "version": "v.1.3.1",
+        "version": "v.1.4.0",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
         "changelog": "- First Release",
@@ -78018,12 +78018,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.3.1",
-          "packageSizeBytes": 4405379,
+          "version": "v.1.4.0",
+          "packageSizeBytes": 3775982,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-03T04:02:15Z",
+          "sourceUpdatedAt": "2026-12-07T15:39:56Z",
           "sourceItemId": "1654",
           "titleId": "KHDD00358"
         }
@@ -81513,11 +81513,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "v.0.1",
-          "packageSizeBytes": 7203097,
+          "packageSizeBytes": 7202665,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-07T00:26:46Z",
+          "sourceUpdatedAt": "2026-12-08T04:30:21Z",
           "sourceItemId": "1452",
           "titleId": "LEGO00001"
         }
@@ -88661,7 +88661,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "xesf",
-        "version": "v.0.10.13",
+        "version": "v.0.11.0",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
         "changelog": "- First Release",
@@ -88680,12 +88680,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.10.13",
-          "packageSizeBytes": 1899700,
+          "version": "v.0.11.0",
+          "packageSizeBytes": 1925774,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-06T13:38:04Z",
+          "sourceUpdatedAt": "2026-12-07T15:36:53Z",
           "sourceItemId": "1758",
           "titleId": "MHRE00001"
         }
@@ -103071,7 +103071,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "germanalvarez15",
-        "version": "v.1.6.3",
+        "version": "v.1.7.0",
         "categoryCode": "2",
         "requirements": "- Game Data Files: your own copy of Need for Speed: Most Wanted (PS2)",
         "changelog": "- First Release",
@@ -103090,12 +103090,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.6.3",
-          "packageSizeBytes": 3283880,
+          "version": "v.1.7.0",
+          "packageSizeBytes": 3707112,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-01T22:44:05Z",
+          "sourceUpdatedAt": "2026-12-07T15:30:44Z",
           "sourceItemId": "4973",
           "titleId": "NFSMWVITA"
         }
@@ -121571,7 +121571,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "MetalSyntax",
-        "version": "v.01.55",
+        "version": "v.01.60",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- fd_fix.skprx in ur0:tai\n- Game Data Files: Android APK, renamed to original.apk, in ux0:data/popclassic",
         "changelog": "- First Release",
@@ -121590,12 +121590,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.01.55",
-          "packageSizeBytes": 1971148,
+          "version": "v.01.60",
+          "packageSizeBytes": 3220978,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-11T21:05:52Z",
+          "sourceUpdatedAt": "2026-12-07T15:40:56Z",
           "sourceItemId": "1527",
           "titleId": "POPC00001"
         }
@@ -122811,7 +122811,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "DrinkingSubset",
-        "version": "v.1.2.3",
+        "version": "v.1.2.5",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -122830,12 +122830,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.2.3",
-          "packageSizeBytes": 602773,
+          "version": "v.1.2.5",
+          "packageSizeBytes": 609899,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-17T18:19:45Z",
+          "sourceUpdatedAt": "2026-12-07T15:35:53Z",
           "sourceItemId": "1790",
           "titleId": "RECM00001"
         }
@@ -148044,7 +148044,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "MetalSyntax",
-        "version": "v.0.1",
+        "version": "v.0.3",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: iOS",
         "changelog": "- First Release",
@@ -148063,12 +148063,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.1",
-          "packageSizeBytes": 2009077,
+          "version": "v.0.3",
+          "packageSizeBytes": 3198405,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-13",
+          "sourceUpdatedAt": "2026-12-07T15:34:53Z",
           "sourceItemId": "1813",
           "titleId": "PSVRFR001"
         }
@@ -148771,7 +148771,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Reyanon",
-        "version": "v.0.20.53",
+        "version": "v.1.0.0",
         "categoryCode": "5",
         "requirements": "",
         "changelog": "- First Release",
@@ -148790,12 +148790,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.20.53",
-          "packageSizeBytes": 10993585,
+          "version": "v.1.0.0",
+          "packageSizeBytes": 14654516,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-05T13:27:38Z",
+          "sourceUpdatedAt": "2026-12-07T15:32:51Z",
           "sourceItemId": "4920",
           "titleId": "RBOX00001"
         }
@@ -212433,7 +212433,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "MetalSyntax",
-        "version": "v.1.40",
+        "version": "v.1.50",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- fd_fix.skprx in ur0:tai\n- Game Data Files: Zenonia 2 (Android) in ux0:data/zenonia2",
         "changelog": "- First Release",
@@ -212452,12 +212452,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.40",
-          "packageSizeBytes": 973727,
+          "version": "v.1.50",
+          "packageSizeBytes": 2177146,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-23",
+          "sourceUpdatedAt": "2026-12-07T15:31:45Z",
           "sourceItemId": "4924",
           "titleId": "PSVZ00002"
         }
@@ -212477,7 +212477,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "MetalSyntax",
-        "version": "v.01.40",
+        "version": "v.01.50",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- fd_fix.skprx in ur0:tai\n- Game Data Files: Zenonia 3 in ux0:data/zenonia3",
         "changelog": "- First Release",
@@ -212496,12 +212496,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.01.40",
-          "packageSizeBytes": 1812693,
+          "version": "v.01.50",
+          "packageSizeBytes": 3014615,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-11T21:05:52Z",
+          "sourceUpdatedAt": "2026-12-07T15:42:57Z",
           "sourceItemId": "1504",
           "titleId": "PSVZ00003"
         }
@@ -377198,7 +377198,7 @@
     }
   ],
   "homebrewImport": {
-    "lastImported": "2026-12-07T15:14:07Z",
+    "lastImported": "2026-12-08T15:28:49Z",
     "recordsAdded": 4701
   }
 }
