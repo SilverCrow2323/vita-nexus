@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T20:48:34Z",
+  "generatedAt": "2026-12-12T19:36:52Z",
   "sources": [
     {
       "sourceId": "nopaystation",
       "name": "NoPayStation",
       "dataset": "PSV_GAMES",
       "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv",
-      "fetchedAt": "2026-12-11T20:48:33Z",
+      "fetchedAt": "2026-12-12T19:36:51Z",
       "recordCount": 3784,
       "notes": "Metadata-only import; 44 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -16,7 +16,7 @@
       "name": "NoPayStation",
       "dataset": "PSP_GAMES",
       "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv",
-      "fetchedAt": "2026-12-11T20:48:33Z",
+      "fetchedAt": "2026-12-12T19:36:51Z",
       "recordCount": 2459,
       "notes": "Metadata-only import; 4 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -25,7 +25,7 @@
       "name": "NoPayStation",
       "dataset": "PSX_GAMES",
       "url": "https://nopaystation.org/tsv/PSX_GAMES.tsv",
-      "fetchedAt": "2026-12-11T20:48:33Z",
+      "fetchedAt": "2026-12-12T19:36:51Z",
       "recordCount": 1648,
       "notes": "Metadata-only import; 20 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -34,8 +34,8 @@
       "name": "VitaHomebrewDB",
       "dataset": "apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-11T20:48:34Z",
-      "recordCount": 1665,
+      "fetchedAt": "2026-12-12T19:36:52Z",
+      "recordCount": 1670,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     },
     {
@@ -43,14 +43,14 @@
       "name": "VitaHomebrewDB",
       "dataset": "psp_apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-11T20:48:34Z",
+      "fetchedAt": "2026-12-12T19:36:52Z",
       "recordCount": 3166,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     }
   ],
   "totals": {
-    "games": 10097,
-    "releases": 12722
+    "games": 10102,
+    "releases": 12727
   },
   "games": [
     {
@@ -7464,7 +7464,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Anezium",
-        "version": "v.1.0",
+        "version": "v.1.1",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
         "changelog": "- First Release.",
@@ -7483,12 +7483,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.0",
-          "packageSizeBytes": 17659006,
+          "version": "v.1.1",
+          "packageSizeBytes": 18729127,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T20:59:33Z",
           "sourceItemId": "5206",
           "titleId": "ALICELG01"
         }
@@ -10551,11 +10551,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "Nightly 2026-12-11",
-          "packageSizeBytes": 354355,
+          "packageSizeBytes": 354567,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "psp_apps.json",
-          "sourceUpdatedAt": "2026-12-11T07:43:14Z",
+          "sourceUpdatedAt": "2026-12-12T02:40:16Z",
           "sourceItemId": "5070"
         }
       ]
@@ -25615,6 +25615,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5244",
+      "title": "Castle of Illusion",
+      "sortTitle": "Castle of Illusion",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Castle of Illusion Starring Mickey Mouse (2013) for the PSVita.",
+      "description": "It is a C++ reimplementation of the engine of the Android version (libViewer_GP.so), rebuilt from the original ARM code. It does not use a loader or any Android emulation: the game runs directly on the Vita, using the original game data.",
+      "developer": "usineur",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "usineur",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5244",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/63ba1835e0d4d1372258fb957e6f956e15349fca16dfa1973e5e82c2cc140568.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/usineur/oz",
+        "releasePageUrl": "https://github.com/usineur/oz/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5244",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 4398732,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-11",
+          "sourceItemId": "5244",
+          "titleId": "OZ0000001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-1622",
       "title": "Castle of Illusion",
       "sortTitle": "Castle of Illusion",
@@ -28814,7 +28858,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "sycorange",
-        "version": "v.2",
+        "version": "v.120.1",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
         "changelog": "- First Release",
@@ -28833,12 +28877,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.2",
+          "version": "v.120.1",
           "packageSizeBytes": 4717654,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:16:53Z",
           "sourceItemId": "5218",
           "titleId": "DCHRON001"
         }
@@ -37653,7 +37697,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "DR34M1FY",
-        "version": "v.0.1.12",
+        "version": "v.0.1.14",
         "categoryCode": "2",
         "requirements": "Own PC copy of de Blob, about 8 GB free",
         "changelog": "- First Release",
@@ -37672,12 +37716,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.1.12",
-          "packageSizeBytes": 3746762,
+          "version": "v.0.1.14",
+          "packageSizeBytes": 3919017,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:01:40Z",
           "sourceItemId": "5172",
           "titleId": "DEBL00001"
         }
@@ -48101,7 +48145,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "chazzarchibald-ops",
-        "version": "v.2.0",
+        "version": "v.2.1",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -48120,12 +48164,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.2.0",
-          "packageSizeBytes": 1489973,
+          "version": "v.2.1",
+          "packageSizeBytes": 1516633,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-08T15:33:54Z",
+          "sourceUpdatedAt": "2026-12-11T21:08:42Z",
           "sourceItemId": "4905",
           "titleId": "ENGR00001"
         }
@@ -59307,6 +59351,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5243",
+      "title": "GameNexumVita",
+      "sortTitle": "GameNexumVita",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "All-in-one suite for PSVita.",
+      "description": "An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.",
+      "developer": "Paxrisen",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Paxrisen",
+        "version": "v.1.0",
+        "categoryCode": "4",
+        "requirements": "",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5243",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/1f095f8e521f60438c754f45a88302930420d48935bacd5cde0f23846ebd3251.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Paxrisen/GameNexumVita",
+        "releasePageUrl": "https://github.com/Paxrisen/GameNexumVita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5243",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 5010374,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-11",
+          "sourceItemId": "5243",
+          "titleId": "GNXV00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-4008",
       "title": "Gamesave",
       "sortTitle": "Gamesave",
@@ -60736,7 +60824,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "irxd",
-        "version": "v.0.3.2",
+        "version": "v.0.4.1",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
         "changelog": "- First Release",
@@ -60755,12 +60843,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.3.2",
-          "packageSizeBytes": 4537367,
+          "version": "v.0.4.1",
+          "packageSizeBytes": 4589136,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-10T19:51:59Z",
+          "sourceUpdatedAt": "2026-12-11T21:10:42Z",
           "sourceItemId": "4818",
           "titleId": "GHVT00001"
         }
@@ -63748,7 +63836,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Rinnegatamante",
-        "version": "v.1.2",
+        "version": "v.1.3",
         "categoryCode": "2",
         "requirements": "Own copy of Gran Turismo 3 (PS2)",
         "changelog": "- First Release",
@@ -63767,12 +63855,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.2",
-          "packageSizeBytes": 10957480,
+          "version": "v.1.3",
+          "packageSizeBytes": 11049306,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:04:41Z",
           "sourceItemId": "5161",
           "titleId": "GTURISMO3"
         }
@@ -76804,7 +76892,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "deathkiller",
-        "version": "Nightly 2026-12-10 (86ff7fa)",
+        "version": "Nightly 2026-12-12 (2b048be)",
         "categoryCode": "2",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
         "changelog": "- First Release",
@@ -76823,12 +76911,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-10 (86ff7fa)",
-          "packageSizeBytes": 9737870,
+          "version": "Nightly 2026-12-12 (2b048be)",
+          "packageSizeBytes": 9752945,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11T07:44:19Z",
+          "sourceUpdatedAt": "2026-12-12T18:40:04Z",
           "sourceItemId": "4909",
           "titleId": "JAZZ20000"
         }
@@ -80463,7 +80551,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "ShayVD",
-        "version": "v.0.3",
+        "version": "v.0.4.0",
         "categoryCode": "2",
         "requirements": "Own ISO of Kingdom Hearts",
         "changelog": "- First Release",
@@ -80482,12 +80570,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.3",
-          "packageSizeBytes": 4469614,
+          "version": "v.0.4.0",
+          "packageSizeBytes": 4251241,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:02:40Z",
           "sourceItemId": "5166",
           "titleId": "KHDC00001"
         }
@@ -80641,7 +80729,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "ggdrn",
-        "version": "v.0.08.08",
+        "version": "v.0.9.0",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: GBA",
         "changelog": "- First Release",
@@ -80660,12 +80748,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.08.08",
-          "packageSizeBytes": 5055427,
+          "version": "v.0.9.0",
+          "packageSizeBytes": 5046264,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-11",
+          "sourceUpdatedAt": "2026-12-11T21:15:44Z",
           "sourceItemId": "1643",
           "titleId": "KHCOM0001"
         }
@@ -84109,11 +84197,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "v.0.1",
-          "packageSizeBytes": 7202803,
+          "packageSizeBytes": 7204819,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-10T14:40:03Z",
+          "sourceUpdatedAt": "2026-12-12T18:39:01Z",
           "sourceItemId": "1452",
           "titleId": "LEGO00001"
         }
@@ -91389,7 +91477,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "xesf",
-        "version": "v.0.11.0",
+        "version": "v.0.12.0",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
         "changelog": "- First Release",
@@ -91408,12 +91496,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.11.0",
-          "packageSizeBytes": 1925774,
+          "version": "v.0.12.0",
+          "packageSizeBytes": 1924455,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-07T15:36:53Z",
+          "sourceUpdatedAt": "2026-12-11T21:13:43Z",
           "sourceItemId": "1758",
           "titleId": "MHRE00001"
         }
@@ -99311,7 +99399,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Grarak",
-        "version": "v.0.3.1",
+        "version": "v.0.4",
         "categoryCode": "2",
         "requirements": "- kubridge.skprx\n- CapUnlocker.skprx\n- Game Data Files: Wii",
         "changelog": "- First Release",
@@ -99330,12 +99418,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.3.1",
-          "packageSizeBytes": 19936277,
+          "version": "v.0.4",
+          "packageSizeBytes": 18883801,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-13T22:02:53Z",
+          "sourceUpdatedAt": "2026-12-11T21:11:43Z",
           "sourceItemId": "1793",
           "titleId": "MH3WII001"
         }
@@ -99355,7 +99443,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "ksymph",
-        "version": "v.1.0",
+        "version": "v.1.1",
         "categoryCode": "2",
         "requirements": "- Game Data Files: PC",
         "changelog": "- First Release.",
@@ -99374,12 +99462,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.0",
+          "version": "v.1.1",
           "packageSizeBytes": 17555382,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:00:40Z",
           "sourceItemId": "5199",
           "titleId": "MSVT00001"
         }
@@ -101360,7 +101448,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "nahucirujano",
-        "version": "v.1.1",
+        "version": "v.1.11",
         "categoryCode": "2",
         "requirements": "Own decrypted IPA of Bug Princess 1.0.8",
         "changelog": "- First Release",
@@ -101379,12 +101467,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.1",
-          "packageSizeBytes": 13143405,
+          "version": "v.1.11",
+          "packageSizeBytes": 13170005,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:07:42Z",
           "sourceItemId": "5118",
           "titleId": "BUGP00001"
         }
@@ -101404,7 +101492,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "nahucirujano",
-        "version": "v.1.01",
+        "version": "v.1.02",
         "categoryCode": "2",
         "requirements": "Own decrypted IPA of Mushihimesama Futari 1.0.4",
         "changelog": "- First Release",
@@ -101423,12 +101511,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.01",
-          "packageSizeBytes": 36856396,
+          "version": "v.1.02",
+          "packageSizeBytes": 36857071,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:05:41Z",
           "sourceItemId": "5150",
           "titleId": "BUGP00002"
         }
@@ -104009,7 +104097,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Buyukcaglar",
-        "version": "v.1.3.1",
+        "version": "v.1.3.2",
         "categoryCode": "2",
         "requirements": "Own PC disc of Need for Speed III",
         "changelog": "- First Release",
@@ -104028,12 +104116,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.3.1",
-          "packageSizeBytes": 5078291,
+          "version": "v.1.3.2",
+          "packageSizeBytes": 5077986,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:06:41Z",
           "sourceItemId": "5138",
           "titleId": "NFS300001"
         }
@@ -106358,6 +106446,57 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5246",
+      "title": "NFS Collection",
+      "sortTitle": "NFS Collection",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Launcher and encyclopedia for Need for Speed Underground, Underground 2, Most Wanted and Carbon. Browse cars, upgrades and wallpapers. No games included.",
+      "description": "Launcher and encyclopedia for Need for Speed Underground, Underground 2, Most Wanted and Carbon. Browse cars, upgrades and wallpapers. No games included.",
+      "developer": "tmorache",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "tmorache",
+        "version": "v.1.1.0",
+        "categoryCode": "4",
+        "requirements": "Compatible NFS ports and their own game files to play",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5246",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/92a1c9f63c1108cdf7a20660151a23877ddd51c89a3a42184023879414711a26.png",
+        "screenshotUrls": [
+          "https://github.com/DrDecki/VitaHomebrewDB/releases/download/shots-6/6f47dbf6444328af3d0b2c921c08f39b270279d67549127d6726460cc148b8ce.jpg",
+          "https://github.com/DrDecki/VitaHomebrewDB/releases/download/shots-a/a7373a3c821555143b2448b1886044336f16dc4d1545d6936821053d1b8b91a8.jpg",
+          "https://github.com/DrDecki/VitaHomebrewDB/releases/download/shots-4/401b8d566465597be642ec3b4a757323dbc060b7fb1a8506805a2478f8a1d9ea.jpg",
+          "https://github.com/DrDecki/VitaHomebrewDB/releases/download/shots-f/f3644ad0a5036aaaf9bf5d33acca16b0a87aefdb5d4c3f914ece37f5e7360ee3.jpg",
+          "https://github.com/DrDecki/VitaHomebrewDB/releases/download/shots-d/d05ff880f33212e2b8df5ecb9644ab46f0dd78af3a962235b9d781d5d1a1830e.jpg",
+          "https://github.com/DrDecki/VitaHomebrewDB/releases/download/shots-c/cdafea29a84969de69a4818d2a31cd02c2003cefecf5e3e104f93f74b6edd730.jpg"
+        ],
+        "sourceProjectUrl": "https://github.com/tmorache/nfs-collection",
+        "releasePageUrl": "https://github.com/tmorache/nfs-collection/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5246",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.1.0",
+          "packageSizeBytes": 26433551,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-12",
+          "sourceItemId": "5246",
+          "titleId": "NFSCOLHUB"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-4919",
       "title": "NFS Hot Pursuit 2 (elmnt22)",
       "sortTitle": "NFS Hot Pursuit 2 (elmnt22)",
@@ -106591,14 +106730,14 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "PacmanicS",
-        "version": "v.0.2",
+        "version": "v.0.42",
         "categoryCode": "2",
         "requirements": "- Game Data Files: your own copy of the original game",
-        "changelog": "- First Release",
+        "changelog": "- [HOTFIX] Restored acceleration and braking on the right stick. The left stick keeps its steering and menu navigation controls.\n- [HOTFIX] Fixed a Free Roam vehicle cache issue that could hide a nearby car while its minimap marker remained visible.",
         "sourceCatalog": "VitaHomebrewDB",
         "sourceCatalogEntryId": "psvita:4876",
         "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
-        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/b83dca6a00268914e33cc829c95d1bfd30200188cf96e0deaa64ffb051f461c6.png",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/219736c0843a2e0a4fc2686c363ced4287559ed5f4aa6c49055ced99a6a001ec.png",
         "screenshotUrls": [],
         "sourceProjectUrl": "",
         "releasePageUrl": "https://pacmanics.com/ps-vita/nfs-underground-2/"
@@ -106610,14 +106749,14 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.2",
-          "packageSizeBytes": 14083600,
+          "version": "v.0.42",
+          "packageSizeBytes": 14499415,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-25T14:38:45Z",
+          "sourceUpdatedAt": "2026-12-12T17:42:45Z",
           "sourceItemId": "4876",
-          "titleId": "NFSU2REL1"
+          "titleId": "NFSU2PAC1"
         }
       ]
     },
@@ -126891,6 +127030,50 @@
           "sourceUpdatedAt": "2020-06-12",
           "sourceItemId": "560",
           "titleId": "PS4LNKGUI"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5242",
+      "title": "PS5ita",
+      "sortTitle": "PS5ita",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "PS5-style launcher that stays open while you play.",
+      "description": "PS5-style launcher that stays open while you play.",
+      "developer": "Fanatiikon",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Fanatiikon",
+        "version": "v.2.1.0",
+        "categoryCode": "4",
+        "requirements": "",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5242",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/a6937aaa0fa9fd97f830ac8c52a796e226a2ea46ebc6c8e02d7c43b1106e30e9.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Fanatiikon/PS5ita",
+        "releasePageUrl": "https://github.com/Fanatiikon/PS5ita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5242",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.2.1.0",
+          "packageSizeBytes": 6410008,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-11",
+          "sourceItemId": "5242",
+          "titleId": "PS5ITA001"
         }
       ]
     },
@@ -154499,7 +154682,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Rinnegatamante",
-        "version": "v.1.5",
+        "version": "v.1.5.1",
         "categoryCode": "2",
         "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
         "changelog": "- First Release",
@@ -154518,12 +154701,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.5",
-          "packageSizeBytes": 28870168,
+          "version": "v.1.5.1",
+          "packageSizeBytes": 28870600,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-27T14:02:33Z",
+          "sourceUpdatedAt": "2026-12-11T21:12:43Z",
           "sourceItemId": "1768",
           "titleId": "RECVX0001"
         }
@@ -179392,6 +179575,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5245",
+      "title": "Super Monkey Ball 2",
+      "sortTitle": "Super Monkey Ball 2",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Super Monkey Ball 2 for PSVita.",
+      "description": "Unofficial native PS Vita port of the Super Monkey Ball 2 Main Game from GameCube. The Vita release uses the original game data from your own disc and runs with a native GXM renderer.",
+      "developer": "hypnomalice",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "hypnomalice",
+        "version": "v.0.1.0-preview.1",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: Gamecube",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5245",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/505ecd1e8ea2216a2ac52b08c45b34a7f33b09a61a22491b08f152e33889f5bc.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/hypnomalice/Super-Vita-Ball-2",
+        "releasePageUrl": "https://github.com/hypnomalice/Super-Vita-Ball-2/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5245",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.1.0-preview.1",
+          "packageSizeBytes": 2575680,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-11",
+          "sourceItemId": "5245",
+          "titleId": "SVBL00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-475",
       "title": "Super Pixel Run",
       "sortTitle": "Super Pixel Run",
@@ -181088,7 +181315,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "GeoffreyMetais",
-        "version": "v.0.2.0",
+        "version": "v.0.3.0",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -181107,12 +181334,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.0.2.0",
-          "packageSizeBytes": 1444248,
+          "version": "v.0.3.0",
+          "packageSizeBytes": 1441502,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-24T20:43:35Z",
+          "sourceUpdatedAt": "2026-12-11T21:09:42Z",
           "sourceItemId": "4825",
           "titleId": "SYNCTHING"
         }
@@ -200736,7 +200963,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Fanatiikon",
-        "version": "v.1.3.0",
+        "version": "v.1.4.0",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -200755,12 +200982,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.3.0",
-          "packageSizeBytes": 172665,
+          "version": "v.1.4.0",
+          "packageSizeBytes": 2077402,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-11T21:03:41Z",
           "sourceItemId": "5165",
           "titleId": "VALC00001"
         }
@@ -207679,7 +207906,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "dekiller82",
-        "version": "v.1.10.2",
+        "version": "v.1.11.0",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -207698,12 +207925,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "v.1.10.2",
-          "packageSizeBytes": 12335016,
+          "version": "v.1.11.0",
+          "packageSizeBytes": 12355347,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-11",
+          "sourceUpdatedAt": "2026-12-11T21:14:44Z",
           "sourceItemId": "1686",
           "titleId": "VXMB00001"
         }
@@ -382918,7 +383145,7 @@
     }
   ],
   "homebrewImport": {
-    "lastImported": "2026-12-11T20:48:34Z",
-    "recordsAdded": 4831
+    "lastImported": "2026-12-12T19:36:52Z",
+    "recordsAdded": 4836
   }
 }

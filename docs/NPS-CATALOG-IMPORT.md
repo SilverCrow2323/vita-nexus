@@ -92,26 +92,26 @@ A homebrew release is represented as a `homebrew` catalog release with a separat
 
 The importer deliberately excludes `url`, `data`, `hash`, `hash2`, checksum and package payload fields. Project source and release-page links are retained only as ordinary informational links.
 
-## Latest verified snapshot · 2026-12-11
+## Latest verified snapshot · 2026-12-12
 
-The canonical snapshot on main was regenerated and validated by [catalog sync run #48872640641](https://github.com/SilverCrow2323/vita-nexus/actions/runs/48872640641).
+The canonical snapshot on main was regenerated and validated by [catalog sync run #49017167408](https://github.com/SilverCrow2323/vita-nexus/actions/runs/49017167408).
 
 | Measure | Verified value |
 |---|---:|
 | Schema version | 1.0.0 |
-| Generated at (UTC) | 2026-12-11T20:48:34Z |
-| Canonical game records | **10,097** |
-| Release records | **12,722** |
-| Homebrew entries | **4,831** |
+| Generated at (UTC) | 2026-12-12T19:36:52Z |
+| Canonical game records | **10,102** |
+| Release records | **12,727** |
+| Homebrew entries | **4,836** |
 
 | Source dataset | Fetched at (UTC) | Accepted rows |
 |---|---|---:|
-| PSV_GAMES | 2026-12-11T20:48:33Z | 3,784 |
-| PSP_GAMES | 2026-12-11T20:48:33Z | 2,459 |
-| PSX_GAMES | 2026-12-11T20:48:33Z | 1,648 |
-| apps.json | 2026-12-11T20:48:34Z | 1,665 |
-| psp_apps.json | 2026-12-11T20:48:34Z | 3,166 |
+| PSV_GAMES | 2026-12-12T19:36:51Z | 3,784 |
+| PSP_GAMES | 2026-12-12T19:36:51Z | 2,459 |
+| PSX_GAMES | 2026-12-12T19:36:51Z | 1,648 |
+| apps.json | 2026-12-12T19:36:52Z | 1,670 |
+| psp_apps.json | 2026-12-12T19:36:52Z | 3,166 |
 
-The exact UTF-8 snapshot file web/data/catalog.json has SHA-256 fea1943274d0ec5b467ae589b01d3baa574542cefb0770daa9ce8c7acfff8951 (Git blob SHA-1 7b15fc60fe8fccd94f43a1afdf6c17e66d7dd93e). Counts are recalculated from canonical JSON records.
+The exact UTF-8 snapshot file web/data/catalog.json has SHA-256 c6ffb054c6965bafaf44308321602b0719edf6f03bcb35d311102c2f44d704fd (Git blob SHA-1 3c05ba039a12ef0afbb66eecd58da094d55dd610). Counts are recalculated from canonical JSON records.
 
 The scheduled importer keeps package URLs, license values, checksums and payloads out of the public catalog. This section is regenerated with the snapshot manifest, README and roadmap in the same catalog-sync commit.
