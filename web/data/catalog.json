@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-14T20:48:36Z",
+  "generatedAt": "2026-12-16T00:20:12Z",
   "sources": [
     {
       "sourceId": "nopaystation",
       "name": "NoPayStation",
       "dataset": "PSV_GAMES",
       "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv",
-      "fetchedAt": "2026-12-14T20:48:35Z",
+      "fetchedAt": "2026-12-16T00:20:11Z",
       "recordCount": 3784,
       "notes": "Metadata-only import; 44 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -16,7 +16,7 @@
       "name": "NoPayStation",
       "dataset": "PSP_GAMES",
       "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv",
-      "fetchedAt": "2026-12-14T20:48:35Z",
+      "fetchedAt": "2026-12-16T00:20:11Z",
       "recordCount": 2459,
       "notes": "Metadata-only import; 4 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -25,7 +25,7 @@
       "name": "NoPayStation",
       "dataset": "PSX_GAMES",
       "url": "https://nopaystation.org/tsv/PSX_GAMES.tsv",
-      "fetchedAt": "2026-12-14T20:48:35Z",
+      "fetchedAt": "2026-12-16T00:20:11Z",
       "recordCount": 1648,
       "notes": "Metadata-only import; 20 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -34,8 +34,8 @@
       "name": "VitaHomebrewDB",
       "dataset": "apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-14T20:48:36Z",
-      "recordCount": 1696,
+      "fetchedAt": "2026-12-16T00:20:12Z",
+      "recordCount": 1706,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     },
     {
@@ -43,14 +43,14 @@
       "name": "VitaHomebrewDB",
       "dataset": "psp_apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-14T20:48:36Z",
+      "fetchedAt": "2026-12-16T00:20:12Z",
       "recordCount": 3166,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     }
   ],
   "totals": {
-    "games": 10128,
-    "releases": 12753
+    "games": 10138,
+    "releases": 12763
   },
   "games": [
     {
@@ -10619,7 +10619,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "PSP-Arkfive",
-        "version": "Nightly 2026-12-11",
+        "version": "Nightly 2026-12-15",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -10638,12 +10638,12 @@
           "targetPlatform": "psp",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-11",
-          "packageSizeBytes": 354567,
+          "version": "Nightly 2026-12-15",
+          "packageSizeBytes": 354887,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "psp_apps.json",
-          "sourceUpdatedAt": "2026-12-12T02:40:16Z",
+          "sourceUpdatedAt": "2026-12-15T15:33:44Z",
           "sourceItemId": "5070"
         }
       ]
@@ -36417,7 +36417,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "Rinnegatamante",
-        "version": "Nightly 2026-11-24",
+        "version": "Nightly 2026-12-15",
         "categoryCode": "5",
         "requirements": "- libshacccg.suprx in ur0:data",
         "changelog": "- First Release",
@@ -36436,12 +36436,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-11-24",
-          "packageSizeBytes": 3152182,
+          "version": "Nightly 2026-12-15",
+          "packageSizeBytes": 3162175,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-11-24",
+          "sourceUpdatedAt": "2026-12-15T15:31:44Z",
           "sourceItemId": "4940",
           "titleId": "DEDALOX64"
         }
@@ -56656,6 +56656,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5274",
+      "title": "Frankie Jones 3D",
+      "sortTitle": "Frankie Jones 3D",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Retro 3D FPS for PSVita.",
+      "description": "Frankie Jones 3D is a first-person 3D game in 320x200 and 256 colors for MS-DOS, Windows, Linux (x86-64 and ARM64), macOS, FreeBSD, the web browser, Android, and the PSP, PS Vita and Nintendo 3DS, with a Doom-style BSP software renderer. The target machine is a 486DX with 8 MB of RAM and VLB graphics. In the code, files and executables it goes by the short name fjones (FJONES.EXE on DOS).\nIt has 32 levels in eight themed wings, a dozen kinds of monster and a final boss, six weapons, its own soundtrack, and is in English, Spanish, Portuguese, French, German and Italian (Frankie speaks all six), with Dutch, Polish and Catalan as text only.",
+      "developer": "axelei",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "axelei",
+        "version": "v.0.4.1",
+        "categoryCode": "1",
+        "requirements": "",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5274",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/c71856eb79d28a3af74747ec842e7d5530e42de6943fe221db0f2926cdd73007.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/axelei/fjones",
+        "releasePageUrl": "https://github.com/axelei/fjones/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5274",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.4.1",
+          "packageSizeBytes": 16617705,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5274",
+          "titleId": "FJNS00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-4661",
       "title": "Frankie's Quest",
       "sortTitle": "Frankie's Quest",
@@ -57342,6 +57386,50 @@
           "sourceUpdatedAt": "2021-05-12",
           "sourceItemId": "2637",
           "titleId": "SLES00000"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5275",
+      "title": "Friday Night Funkin'",
+      "sortTitle": "Friday Night Funkin'",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "A reimplementation of Friday Night Funkin' for the PSVita.",
+      "description": "A reimplementation of Friday Night Funkin' v0.8.6 for the PlayStation Vita!\nUh oh! Your tryin to kiss ur hot girlfriend, but her MEAN and EVIL dad is trying to KILL you! He's an ex-rockstar, the only way to get to his heart? The power of music...\nIt's basically like DDR, press arrow when arrow over other arrow. And uhhh don't die.",
+      "developer": "cy",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "cy",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5275",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/3b953bf155b196fc464baddabca18505d07de081a0d0da9d1a08663349b4813a.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/PupueStudios/FunkinCpp-Releases",
+        "releasePageUrl": "https://github.com/PupueStudios/FunkinCpp-Releases/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5275",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 16239958,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5275",
+          "titleId": "FNFC00001"
         }
       ]
     },
@@ -79102,6 +79190,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5277",
+      "title": "JYDGE",
+      "sortTitle": "JYDGE",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of JYDGE for PSVita.",
+      "description": "This is a wrapper/port of JYDGE by 10tons for the PS Vita.\nThe loader runs the ARMv7 code from the Android version of JYDGE natively on the Vita. It provides the Android functions the game needs, handles graphics through vitaGL and plays music and sound effects through SoLoud.",
+      "developer": "Rinnegatamante & TheFloW",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Rinnegatamante & TheFloW",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5277",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/d87960bf894a6f0818e20d9ab8ed59481df760fb067c2b83335c9e18778a9b23.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Rinnegatamante/jydge_vita",
+        "releasePageUrl": "https://github.com/Rinnegatamante/jydge_vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5277",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 1595448,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5277",
+          "titleId": "JYDGE0000"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-356",
       "title": "K.E.T.M. Vita",
       "sortTitle": "K.E.T.M. Vita",
@@ -81154,6 +81286,50 @@
           "sourceDataset": "psp_apps.json",
           "sourceUpdatedAt": "2011-01-01",
           "sourceItemId": "2115"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5278",
+      "title": "Kingdom Rush",
+      "sortTitle": "Kingdom Rush",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Kingdom Rush for PSVita.",
+      "description": "An unofficial PS Vita port of the desktop version of Kingdom Rush. It contains no game data: no game code, images, sounds, music, fonts or text. You need your own, legally bought copy of the desktop game (GOG or Steam). On its first launch the Vita converts the game from your own copy of Kingdom Rush.exe.",
+      "developer": "Przemek031",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Przemek031",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5278",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/35e4a082a7f69d238f63cf287dfce16e64af1bc1db00f5655193efed2784b940.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Przemek031/kingdomrush-vita",
+        "releasePageUrl": "https://github.com/Przemek031/kingdomrush-vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5278",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 3966282,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5278",
+          "titleId": "KRSH00001"
         }
       ]
     },
@@ -84505,11 +84681,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "v.0.1",
-          "packageSizeBytes": 7204819,
+          "packageSizeBytes": 7206117,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-12T18:39:01Z",
+          "sourceUpdatedAt": "2026-12-15T15:32:44Z",
           "sourceItemId": "1452",
           "titleId": "LEGO00001"
         }
@@ -100731,6 +100907,50 @@
           "sourceUpdatedAt": "2008-07-19",
           "sourceItemId": "3619",
           "titleId": "MOTI00920"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5279",
+      "title": "MotoRCR97",
+      "sortTitle": "MotoRCR97",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Moto Racer (1997) for PSVita.",
+      "description": "MotoRCR97 is a PlayStation Vita (arm-vita-eabi + vitaGL) fork of MotoRacerRecomp, bringing Moto Racer (Delphine Software, 1997) natively to the PS Vita through static recompilation â€” no emulator or Wine. Like the upstream project, this repository contains no copyrighted game code or game assets; you need your own GOG copy of Moto Racer.",
+      "developer": "PerfectDarkDD",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "PerfectDarkDD",
+        "version": "v.0.26",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5279",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/be00d782c1c869fc5ccef08dfb7701f5b42c01b9f2326c33bd43f79aa3a2936c.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/PerfectDarkDD/MotoRCR97",
+        "releasePageUrl": "https://github.com/PerfectDarkDD/MotoRCR97/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5279",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.26",
+          "packageSizeBytes": 3292117,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5279",
+          "titleId": "MRCR00001"
         }
       ]
     },
@@ -120565,6 +120785,50 @@
           "sourceUpdatedAt": "",
           "sourceItemId": "2281",
           "titleId": "PIXP00795"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5276",
+      "title": "Pizza Tower",
+      "sortTitle": "Pizza Tower",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Pizza Tower for PSVita.",
+      "description": "An unofficial port of the PC (Steam) version of Pizza Tower to the PS Vita, a 2D platformer in the style of Wario Land, built around speed, exploring levels and chasing a high score. The pixel art is drawn like a 90s cartoon, and the game has an upbeat soundtrack.\nWith a max overclock, this port runs at 60 fps in most places, with a couple of exceptions in more intensive rooms. All levels work and all characters are playable, including the Swap Mode. PS TV support is implemented with full controller support, rumble and 1-2 players in Swap Mode. All of the game's languages are supported.",
+      "developer": "Jailbored",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Jailbored",
+        "version": "v.1.1",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5276",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/b21bf6fb2d45a1bab5c64b11b657b998130787dfe0476c4831adea4b08669272.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Jailbored/PizzaTowerVita",
+        "releasePageUrl": "https://github.com/Jailbored/PizzaTowerVita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5276",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.1",
+          "packageSizeBytes": 1103697,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5276",
+          "titleId": "PZTW00001"
         }
       ]
     },
@@ -153017,6 +153281,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5280",
+      "title": "RE Degeneration",
+      "sortTitle": "RE Degeneration",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Resident Evil: Degeneration for PSVita.",
+      "description": "This is a native wrapper/port of Resident Evil Degeneration for the PS Vita.\nThe port loads the Android ARM executables from a legally obtained copy of the game, resolves their imports with native Vita functions and provides the Android/Airplay services they need, including graphics, audio, video, input and filesystem access. The game code runs natively on the Vita, rather than inside a CPU emulator.\nThis project is a reverse-engineered reimplementation of an earlier closed-source PS Vita port of the same game distributed in violation of vitaGL's LGPL license: the corresponding library sources and means to relink the application with a modified version of the library were not made available, and the original port's author refused requests to bring the distribution into compliance.",
+      "developer": "Rinnegatamante",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Rinnegatamante",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5280",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/296ef717329f918e0bdcc08b3ce681fcd55004ba4c5155d402a8a7780d9aebb7.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Rinnegatamante/re-degeneration",
+        "releasePageUrl": "https://github.com/Rinnegatamante/re-degeneration/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5280",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 8324328,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5280",
+          "titleId": "REDG00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-2031",
       "title": "RE3 PSP",
       "sortTitle": "RE3 PSP",
@@ -170664,6 +170972,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5281",
+      "title": "Soccer Physics",
+      "sortTitle": "Soccer Physics",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Physics-based soccer for one or two players on a single PS Vita.",
+      "description": "Soccer Physics is a native PS Vita port of Otto-Ville Ojala’s soccer game. Each team uses one button to jump and kick. The game supports matches against the CPU and local two-player matches on one console. First-to-five and endless modes feature randomized rounds that change the pitch, ball or goals.",
+      "developer": "disp06",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "disp06",
+        "version": "v.1.01",
+        "categoryCode": "2",
+        "requirements": "",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5281",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/f5faf5637cf6b2f863ba4504d67bf9d9a70a9bfc3b3d9e793361240e303db91d.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/disp06/Soccer_Physics_ps_vita",
+        "releasePageUrl": "https://github.com/disp06/Soccer_Physics_ps_vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5281",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.01",
+          "packageSizeBytes": 4829620,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5281",
+          "titleId": "SOCP00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-1434",
       "title": "Soda Dungeon Vita",
       "sortTitle": "Soda Dungeon Vita",
@@ -187218,6 +187570,50 @@
           "sourceUpdatedAt": "2010-01-01",
           "sourceItemId": "3971",
           "titleId": "FART00726"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5282",
+      "title": "The Force Engine",
+      "sortTitle": "The Force Engine",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of The Force Engine for PSVita.",
+      "description": "Ã¢â‚¬Å“The Force EngineÃ¢â‚¬Â is a project with the goal to reverse engineer and rebuild the Ã¢â‚¬Å“Jedi EngineÃ¢â‚¬Â for modern systems and the games that used that engine, like Ã¢â‚¬Å“STAR WARS: Dark ForcesÃ¢â‚¬Â and Ã¢â‚¬Å“OutlawsÃ¢â‚¬Â. This repository ports it to the PS Vita, so Ã¢â‚¬Å“STAR WARSÃ¢â€žÂ¢: Dark ForcesÃ¢â‚¬Â runs natively on the handheld.",
+      "developer": "GalacticSage",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "GalacticSage",
+        "version": "v.00.02-playtest2",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5282",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/8585d23d5883778ee2275ea372a368f77f5d633d8d018e4ecc5c72056378b259.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/GalacticSage/TheForceEngine-VITA",
+        "releasePageUrl": "https://github.com/GalacticSage/TheForceEngine-VITA/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5282",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.00.02-playtest2",
+          "packageSizeBytes": 10130251,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5282",
+          "titleId": "TFEVITA01"
         }
       ]
     },
@@ -208668,6 +209064,50 @@
           "sourceUpdatedAt": "2026-12-11",
           "sourceItemId": "5111",
           "titleId": "VTWI00001"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5283",
+      "title": "VitaUAE HD",
+      "sortTitle": "VitaUAE HD",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Amiga emulator (A500 to A4000) for PSVita.",
+      "description": "VitaUAE HD is an emulator for classic Amiga computers, from the A500 to the A4000. It is a port of uae4arm-rpi with a frontend written for the PS Vita.",
+      "developer": "radi7777",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "radi7777",
+        "version": "v.0.95",
+        "categoryCode": "5",
+        "requirements": "",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5283",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/2b810c050909d976aea21d9f6df29349f9bb0d7b9c75e01d19223135d4cedca2.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/radi7777/VitaUAE-HD",
+        "releasePageUrl": "https://github.com/radi7777/VitaUAE-HD/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5283",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.95",
+          "packageSizeBytes": 3785343,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-15",
+          "sourceItemId": "5283",
+          "titleId": "UAEA00001"
         }
       ]
     },
@@ -384289,7 +384729,7 @@
     }
   ],
   "homebrewImport": {
-    "lastImported": "2026-12-14T20:48:36Z",
-    "recordsAdded": 4862
+    "lastImported": "2026-12-16T00:20:12Z",
+    "recordsAdded": 4872
   }
 }
