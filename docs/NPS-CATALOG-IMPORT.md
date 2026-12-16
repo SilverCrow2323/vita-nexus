@@ -94,24 +94,24 @@ The importer deliberately excludes `url`, `data`, `hash`, `hash2`, checksum and 
 
 ## Latest verified snapshot · 2026-12-16
 
-The canonical snapshot on main was regenerated and validated by [catalog sync run #49682351975](https://github.com/SilverCrow2323/vita-nexus/actions/runs/49682351975).
+The canonical snapshot on main was regenerated and validated by [catalog sync run #49831713452](https://github.com/SilverCrow2323/vita-nexus/actions/runs/49831713452).
 
 | Measure | Verified value |
 |---|---:|
 | Schema version | 1.0.0 |
-| Generated at (UTC) | 2026-12-16T00:20:12Z |
-| Canonical game records | **10,138** |
-| Release records | **12,763** |
-| Homebrew entries | **4,872** |
+| Generated at (UTC) | 2026-12-16T15:22:25Z |
+| Canonical game records | **10,147** |
+| Release records | **12,772** |
+| Homebrew entries | **4,881** |
 
 | Source dataset | Fetched at (UTC) | Accepted rows |
 |---|---|---:|
-| PSV_GAMES | 2026-12-16T00:20:11Z | 3,784 |
-| PSP_GAMES | 2026-12-16T00:20:11Z | 2,459 |
-| PSX_GAMES | 2026-12-16T00:20:11Z | 1,648 |
-| apps.json | 2026-12-16T00:20:12Z | 1,706 |
-| psp_apps.json | 2026-12-16T00:20:12Z | 3,166 |
+| PSV_GAMES | 2026-12-16T15:22:24Z | 3,784 |
+| PSP_GAMES | 2026-12-16T15:22:24Z | 2,459 |
+| PSX_GAMES | 2026-12-16T15:22:24Z | 1,648 |
+| apps.json | 2026-12-16T15:22:25Z | 1,715 |
+| psp_apps.json | 2026-12-16T15:22:25Z | 3,166 |
 
-The exact UTF-8 snapshot file web/data/catalog.json has SHA-256 b56bf1446cbc864b2b0cc1ad5dd9498359d6ee96810dc408dcacbb4ba76a158f (Git blob SHA-1 32a6b23f85910c70f55ac88b38e7f731301d5056). Counts are recalculated from canonical JSON records.
+The exact UTF-8 snapshot file web/data/catalog.json has SHA-256 2c0c487ebf6aa34972b694fad434535a06744ca50f8597b7c0cde58748596739 (Git blob SHA-1 9c13519aaf2c72501258b882b7d6c2084cd5d04e). Counts are recalculated from canonical JSON records.
 
 The scheduled importer keeps package URLs, license values, checksums and payloads out of the public catalog. This section is regenerated with the snapshot manifest, README and roadmap in the same catalog-sync commit.
