@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T10:30:41Z",
+  "generatedAt": "2026-12-19T10:00:22Z",
   "sources": [
     {
       "sourceId": "nopaystation",
       "name": "NoPayStation",
       "dataset": "PSV_GAMES",
       "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv",
-      "fetchedAt": "2026-12-18T10:30:40Z",
+      "fetchedAt": "2026-12-19T10:00:21Z",
       "recordCount": 3784,
       "notes": "Metadata-only import; 44 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -16,7 +16,7 @@
       "name": "NoPayStation",
       "dataset": "PSP_GAMES",
       "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv",
-      "fetchedAt": "2026-12-18T10:30:40Z",
+      "fetchedAt": "2026-12-19T10:00:21Z",
       "recordCount": 2459,
       "notes": "Metadata-only import; 4 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -25,7 +25,7 @@
       "name": "NoPayStation",
       "dataset": "PSX_GAMES",
       "url": "https://nopaystation.org/tsv/PSX_GAMES.tsv",
-      "fetchedAt": "2026-12-18T10:30:40Z",
+      "fetchedAt": "2026-12-19T10:00:21Z",
       "recordCount": 1648,
       "notes": "Metadata-only import; 20 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -34,8 +34,8 @@
       "name": "VitaHomebrewDB",
       "dataset": "apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-18T10:30:41Z",
-      "recordCount": 1729,
+      "fetchedAt": "2026-12-19T10:00:22Z",
+      "recordCount": 1733,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     },
     {
@@ -43,14 +43,14 @@
       "name": "VitaHomebrewDB",
       "dataset": "psp_apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-18T10:30:41Z",
+      "fetchedAt": "2026-12-19T10:00:22Z",
       "recordCount": 3166,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     }
   ],
   "totals": {
-    "games": 10161,
-    "releases": 12786
+    "games": 10165,
+    "releases": 12790
   },
   "games": [
     {
@@ -10619,7 +10619,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "PSP-Arkfive",
-        "version": "Nightly 2026-12-17",
+        "version": "Nightly 2026-12-19",
         "categoryCode": "4",
         "requirements": "",
         "changelog": "- First Release",
@@ -10638,12 +10638,12 @@
           "targetPlatform": "psp",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-17",
-          "packageSizeBytes": 355223,
+          "version": "Nightly 2026-12-19",
+          "packageSizeBytes": 355078,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "psp_apps.json",
-          "sourceUpdatedAt": "2026-12-17T10:14:22Z",
+          "sourceUpdatedAt": "2026-12-19T09:30:19Z",
           "sourceItemId": "5070"
         }
       ]
@@ -58153,6 +58153,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5310",
+      "title": "Full Spectrum Warrior",
+      "sortTitle": "Full Spectrum Warrior",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Full Spectrum Warrior for PSVita.",
+      "description": "A native port of Full Spectrum Warrior for PC (Linux and Windows), Android and the PlayStation Vita, with a launcher that installs the game from your own copy.\nThe game code is ported by hand to C++ and draws through its own Vulkan renderer (GXM on the Vita); it is not an emulator. The repository contains no game content: you need your own copy of Full Spectrum Warrior. The launcher reads it, checks every file against known checksums and installs the data into a private folder.",
+      "developer": "FridiNaTor1",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "FridiNaTor1",
+        "version": "v.0.1.1",
+        "categoryCode": "2",
+        "requirements": "- Game Data Files: PC/Xbox/PS2",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5310",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/04ea52fc0d7efa9cd068a8d2199e944608fa0292a55e6896d1518d4386ee9d13.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/FridiNaTor1/FSWLauncher",
+        "releasePageUrl": "https://github.com/FridiNaTor1/FSWLauncher/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5310",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.1.1",
+          "packageSizeBytes": 7524565,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-18",
+          "sourceItemId": "5310",
+          "titleId": "FSWPORT01"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-2998",
       "title": "FullMetalTD",
       "sortTitle": "FullMetalTD",
@@ -63337,6 +63381,50 @@
           "sourceUpdatedAt": "2008-03-02",
           "sourceItemId": "2214",
           "titleId": "EBOO00649"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5311",
+      "title": "GoldenEye: Rogue Agent",
+      "sortTitle": "GoldenEye: Rogue Agent",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Engine rewrite of GoldenEye: Rogue Agent for PSVita.",
+      "description": "An unofficial port of GoldenEye: Rogue Agent to the PS Vita, built from the Xbox (NTSC-U) release.\nGERA is a fan project. It is not affiliated with, endorsed by or connected to Electronic Arts, Amazon, MGM, EON, Danjaq, or Sony. GoldenEye and James Bond are trademarks of their respective owners.",
+      "developer": "n0man1s",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "n0man1s",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5311",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/ba452ef17ab5a69c26ba1fb545992ba21f460e647918496c96479b2bb37a89e2.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/n0man1s/GERA-Vita",
+        "releasePageUrl": "https://github.com/n0man1s/GERA-Vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5311",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 1982399,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-18",
+          "sourceItemId": "5311",
+          "titleId": "GERA00001"
         }
       ]
     },
@@ -77464,7 +77552,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "deathkiller",
-        "version": "Nightly 2026-12-15 (988d1a1)",
+        "version": "Nightly 2026-12-19 (bc78274)",
         "categoryCode": "2",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
         "changelog": "- First Release",
@@ -77483,12 +77571,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-15 (988d1a1)",
-          "packageSizeBytes": 9758978,
+          "version": "Nightly 2026-12-19 (bc78274)",
+          "packageSizeBytes": 9866926,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-16T08:44:39Z",
+          "sourceUpdatedAt": "2026-12-19T09:31:24Z",
           "sourceItemId": "4909",
           "titleId": "JAZZ20000"
         }
@@ -84945,11 +85033,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "v.0.1",
-          "packageSizeBytes": 7212712,
+          "packageSizeBytes": 7212938,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-18T05:41:22Z",
+          "sourceUpdatedAt": "2026-12-19T09:29:19Z",
           "sourceItemId": "1452",
           "titleId": "LEGO00001"
         }
@@ -116767,6 +116855,50 @@
           "sourceUpdatedAt": "2026-11-11",
           "sourceItemId": "1800",
           "titleId": "PPMR00001"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5312",
+      "title": "Paper Mario: The Thousand-Year Door",
+      "sortTitle": "Paper Mario: The Thousand-Year Door",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Paper Mario: The Thousand-Year Door for PSVita.",
+      "description": "A native PSvita port of Paper Mario: The Thousand-Year Door, based on the TTYD decompilation.",
+      "developer": "Rinnegatamante",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Rinnegatamante",
+        "version": "v.0.9",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: Gamecube",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5312",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/53d33292e1099c025b6217a6a06a2a78d534230e1fad18a0f22c76a902962dde.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Rinnegatamante/paper-mario-ttyd",
+        "releasePageUrl": "https://github.com/Rinnegatamante/paper-mario-ttyd/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5312",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.9",
+          "packageSizeBytes": 12884601,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-18",
+          "sourceItemId": "5312",
+          "titleId": "TTYD00001"
         }
       ]
     },
@@ -206066,6 +206198,50 @@
           "sourceUpdatedAt": "2026-08-04T08:37:20Z",
           "sourceItemId": "1025",
           "titleId": "WDVCLI001"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5313",
+      "title": "Vita-Wind",
+      "sortTitle": "Vita-Wind",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Engine rewrite of Morrowind for PSVita.",
+      "description": "Vita-Wind is an engine for The Elder Scrolls III: Morrowind on the PS Vita, including the Tribunal and Bloodmoon expansions. It grew out of MW3DS, a from-scratch Morrowind\nengine for the Nintendo 3DS, with the graphics, sound, controls and menus rebuilt for the Vita's single screen.\nIt renders with the Vita's native GXM graphics library at 960x544 and targets 60 fps. The game's movies are played back with the Vita's hardware video decoder.\nThe game data is generated from a PC copy of Morrowind by a converter for Windows, Mac and Linux that comes with each release. No game files are included.",
+      "developer": "TheLostPantheon",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "TheLostPantheon",
+        "version": "v.1.0.0",
+        "categoryCode": "2",
+        "requirements": "- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5313",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/7019f6d9fb12a2e53ebbc24f0fd3bb6cf2807dabfdd4c94330b7c5f9378124f2.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/TheLostPantheon/vita-wind",
+        "releasePageUrl": "https://github.com/TheLostPantheon/vita-wind/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5313",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0.0",
+          "packageSizeBytes": 2647705,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-18",
+          "sourceItemId": "5313",
+          "titleId": "VWND00001"
         }
       ]
     },
@@ -385750,7 +385926,7 @@
     }
   ],
   "homebrewImport": {
-    "lastImported": "2026-12-18T10:30:41Z",
-    "recordsAdded": 4895
+    "lastImported": "2026-12-19T10:00:22Z",
+    "recordsAdded": 4899
   }
 }
