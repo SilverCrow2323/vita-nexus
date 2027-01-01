@@ -62,11 +62,11 @@ The metadata-only catalog build currently contains:
 
 | Collection | Entries |
 |---|---:|
-| Canonical game records | **10,612** |
-| Release records | **13,237** |
-| Vita + PSP homebrew entries | **5,346** |
+| Canonical game records | **10,626** |
+| Release records | **13,251** |
+| Vita + PSP homebrew entries | **5,360** |
 
-<sub>Snapshot generated at 2026-12-31 12:17:14 UTC (schema 1.0.0). See the [catalog snapshot manifest](docs/CATALOG-SNAPSHOT-MANIFEST.md) for source counts and SHA-256 provenance.</sub>
+<sub>Snapshot generated at 2027-01-01 12:45:46 UTC (schema 1.0.0). See the [catalog snapshot manifest](docs/CATALOG-SNAPSHOT-MANIFEST.md) for source counts and SHA-256 provenance.</sub>
 
 Browse the [catalog interface](web/catalog.html) or inspect the [raw catalog snapshot](web/data/catalog.json).
 
@@ -100,7 +100,7 @@ Keep the interface readable. Use short labels, plain English and direct copy. No
 | Product direction, architecture and visual system | 🟢 Defined |
 | Cyberpunk manga web portal and catalog browser | 🟢 Implemented |
 | NPS + Vita/PSP homebrew metadata pipeline | 🟢 Implemented; metadata-only |
-| Public catalog snapshot | 🟢 10,612 games · 13,237 releases · 5,346 homebrew entries |
+| Public catalog snapshot | 🟢 10,626 games · 13,251 releases · 5,360 homebrew entries |
 | Regional editions and release details | 🟢 Implemented |
 | Cross-platform recommendation engine | 🟢 Implemented; curated editorial coverage is growing |
 | Native PS Vita application / VPK | 🟢 Implemented · native 00.10 (magazine redesign; visual recheck pending) |

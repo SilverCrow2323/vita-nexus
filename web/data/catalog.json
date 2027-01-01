@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-31T12:17:14Z",
+  "generatedAt": "2027-01-01T12:45:46Z",
   "sources": [
     {
       "sourceId": "nopaystation",
       "name": "NoPayStation",
       "dataset": "PSV_GAMES",
       "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv",
-      "fetchedAt": "2026-12-31T12:17:13Z",
+      "fetchedAt": "2027-01-01T12:45:45Z",
       "recordCount": 3784,
       "notes": "Metadata-only import; 44 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -16,7 +16,7 @@
       "name": "NoPayStation",
       "dataset": "PSP_GAMES",
       "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv",
-      "fetchedAt": "2026-12-31T12:17:13Z",
+      "fetchedAt": "2027-01-01T12:45:45Z",
       "recordCount": 2459,
       "notes": "Metadata-only import; 4 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -25,7 +25,7 @@
       "name": "NoPayStation",
       "dataset": "PSX_GAMES",
       "url": "https://nopaystation.org/tsv/PSX_GAMES.tsv",
-      "fetchedAt": "2026-12-31T12:17:13Z",
+      "fetchedAt": "2027-01-01T12:45:45Z",
       "recordCount": 1648,
       "notes": "Metadata-only import; 20 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -34,8 +34,8 @@
       "name": "VitaHomebrewDB",
       "dataset": "apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-31T12:17:14Z",
-      "recordCount": 2114,
+      "fetchedAt": "2027-01-01T12:45:46Z",
+      "recordCount": 2128,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     },
     {
@@ -43,14 +43,14 @@
       "name": "VitaHomebrewDB",
       "dataset": "psp_apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2026-12-31T12:17:14Z",
+      "fetchedAt": "2027-01-01T12:45:46Z",
       "recordCount": 3232,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     }
   ],
   "totals": {
-    "games": 10612,
-    "releases": 13237
+    "games": 10626,
+    "releases": 13251
   },
   "games": [
     {
@@ -11696,11 +11696,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "Nightly 2026-12-31",
-          "packageSizeBytes": 354206,
+          "packageSizeBytes": 354202,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "psp_apps.json",
-          "sourceUpdatedAt": "2026-12-31T06:59:14Z",
+          "sourceUpdatedAt": "2026-12-31T23:48:14Z",
           "sourceItemId": "5070"
         }
       ]
@@ -22060,6 +22060,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5843",
+      "title": "Bounce Boing Touch Voyage",
+      "sortTitle": "Bounce Boing Touch Voyage",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Nokia's 3D platformer Bounce Boing Voyage.",
+      "description": "Bounce Boing Touch Voyage is an unofficial PS Vita port of Nokia's 2008 3D platform game Bounce Boing Voyage, based on the Bounce Boing Touch Voyage project by Murad101012.\nThe game combines the original N-Gage adventure with five exclusive levels from Bounce Touch. Players explore the Skybean, Mushroom and Hypnotoid worlds, overcome obstacles, solve environmental puzzles and switch between different forms of Bounce, each featuring unique gameplay abilities.\nThe PS Vita port uses recompiled game code and a platform-specific runtime instead of a general-purpose Symbian emulator.",
+      "developer": "Lukemcpe",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Lukemcpe",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: Mobile",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5843",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/e5a890075f673e852e8d00b514e69291591bd9545c42384224da4273fa16b717.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Lukemcpe/Bounce-Boing-Touch-Voyage-Vita",
+        "releasePageUrl": "https://github.com/Lukemcpe/Bounce-Boing-Touch-Voyage-Vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5843",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 8741505,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5843",
+          "titleId": "LKBB00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-1613",
       "title": "Bounce Evolution",
       "sortTitle": "Bounce Evolution",
@@ -29353,6 +29397,50 @@
           "sourceUpdatedAt": "2026-08-13",
           "sourceItemId": "1478",
           "titleId": "CEX2REX20"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5845",
+      "title": "Champions of Norrath",
+      "sortTitle": "Champions of Norrath",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Champions of Norrath for PSVita.",
+      "description": "A native PS Vita port of the PS2 game Champions of Norrath (2004). It is not an emulator: the game's own program was translated and runs as ARM code, with a new renderer, sound, input and online play.",
+      "developer": "boruno-dev",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "boruno-dev",
+        "version": "v.30h",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5845",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/boruno-dev/champions-of-norrath-psvita",
+        "releasePageUrl": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5845",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.30h",
+          "packageSizeBytes": 16810254,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5845",
+          "titleId": "CONR00001"
         }
       ]
     },
@@ -45615,6 +45703,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5839",
+      "title": "Dodonpachi Resurrection",
+      "sortTitle": "Dodonpachi Resurrection",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Dodonpachi Resurrection HD for PSVita.",
+      "description": "An unofficial PlayStation Vita port of iOS Dodonpachi Resurrection HD (Dodonpachi Daifukkatsu, CAVE, version 1.0.0).\nThe port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen or with buttons. It adds an options menu, separate records for every difficulty, an optional Unlock All, the arcade's slowdown and bullet limit, and support for the soundtracks of the PC games.",
+      "developer": "nahucirujano",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "nahucirujano",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: iOS",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5839",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/476913f1018b0d2a51ab1e483cde3be2a9078c522d8ed192ff8abf14f309b870.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/nahucirujano/daifukkatsu-vita",
+        "releasePageUrl": "https://github.com/nahucirujano/daifukkatsu-vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5839",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 35502605,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5839",
+          "titleId": "DDPD00002"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-4253",
       "title": "Dofous",
       "sortTitle": "Dofous",
@@ -49295,6 +49427,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5846",
+      "title": "Dusklight",
+      "sortTitle": "Dusklight",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of The Legend of Zelda: Twilight Princess for PSVita.",
+      "description": "This is an unofficial port of Dusklight, the reimplementation of Twilight Princess, to the PS Vita. It was written mostly with AI and has nothing to do with the Dusklight team, so please report problems here and not there.",
+      "developer": "nas-t",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "nas-t",
+        "version": "v.2.0.4-vita.3",
+        "categoryCode": "2",
+        "requirements": "- Game Data Files: Gamecube",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5846",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/d1754c8f76b13afde8c17931629d628497204e604c1020ef0a5532a88e958d51.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/nas-t/dusklight-vita",
+        "releasePageUrl": "https://github.com/nas-t/dusklight-vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5846",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.2.0.4-vita.3",
+          "packageSizeBytes": 12356690,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5846",
+          "titleId": "DUSKLIGHT"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-1835",
       "title": "DuskOnVita",
       "sortTitle": "DuskOnVita",
@@ -49877,6 +50053,50 @@
           "sourceUpdatedAt": "2006-01-01",
           "sourceItemId": "2618",
           "titleId": "TEST00320"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5840",
+      "title": "EarthBound",
+      "sortTitle": "EarthBound",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Snes9x 2005 enhanced build for EarthBound.",
+      "description": "EarthBound Vita runs the USA version of EarthBound on PlayStation Vita using Snes9x 2005 and Libretro. It adapts the Mother 3 Vita frontend and adds optional widescreen exploration.",
+      "developer": "BabaHalwa",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "BabaHalwa",
+        "version": "v.1.1.0",
+        "categoryCode": "2",
+        "requirements": "- Game Data Files: SNES",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5840",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/2a8c5934ea6339f9a7e000587462e78efbed00015d8e8d338b44cff2eec56515.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/BabaHalwa/EarthBound-Vita",
+        "releasePageUrl": "https://github.com/BabaHalwa/EarthBound-Vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5840",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.1.0",
+          "packageSizeBytes": 70312300,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5840",
+          "titleId": "EBWD00001"
         }
       ]
     },
@@ -63643,6 +63863,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5841",
+      "title": "FUEL",
+      "sortTitle": "FUEL",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of FUEL for PSVita.",
+      "description": "FUEL, the open-world off-road racing game made by Asobo Studio and published by Codemasters in 2009, never came to handhelds or modern platforms. OpenFUEL is an open-source reimplementation that reads the files of the PC copy you own and lets you play its world natively.",
+      "developer": "marcolaux",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "marcolaux",
+        "version": "v.1.0.1",
+        "categoryCode": "2",
+        "requirements": "- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5841",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/f6ce38ee4362799215a63817a7bbe98ec3a17bffedb8c33726a800cb0c7255bb.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/marcolaux/openfuel",
+        "releasePageUrl": "https://github.com/marcolaux/openfuel/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5841",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0.1",
+          "packageSizeBytes": 350560510,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5841",
+          "titleId": "FUELIG001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-5310",
       "title": "Full Spectrum Warrior",
       "sortTitle": "Full Spectrum Warrior",
@@ -68250,6 +68514,50 @@
           "sourceUpdatedAt": "2024-05-27",
           "sourceItemId": "1124",
           "titleId": "GNPL00001"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5847",
+      "title": "GNOSIA",
+      "sortTitle": "GNOSIA",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Gnosia (PC) for PS Vita.",
+      "description": "GNOSIA is a science fiction role-playing game and visual novel by Petit Depotto, published on PC by PLAYISM. The crew of a drifting spaceship has been infiltrated by the Gnosia, who pose as humans and eliminate the others one by one.\nUnofficial PS Vita port of the PC (Steam) version, which includes English, Japanese and Simplified Chinese. It runs on Radical, an open-source runtime for Unity games, with the game's code converted from the user's own copy. On a PS Vita it runs at 60 FPS most of the time.\nThe port supports touch and physical controls, trophies through the NoTrpDrm plugin, and saves brought over from the PC version.",
+      "developer": "jrefill",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "jrefill",
+        "version": "v.0.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5847",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/adcc763613d350e051c1f72281ef7af160a3b56db968e3d3304fd72608ff3c0c.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/jrefill/gnosia-vita",
+        "releasePageUrl": "https://github.com/jrefill/gnosia-vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5847",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.1.0",
+          "packageSizeBytes": 7532413,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5847",
+          "titleId": "GNSA00001"
         }
       ]
     },
@@ -80806,6 +81114,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5848",
+      "title": "Infinity Blade II Vita",
+      "sortTitle": "Infinity Blade II Vita",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Infinity Blade II for PSVita.",
+      "description": "The port is an iOS loader: it runs the game's own 32-bit code, from the player's IPA, on the Vita and supplies everything it expects from iOS (the Objective-C runtime, UIKit, OpenGL ES, sound, files, touch). This repository and its releases contain no game code and no game data: players use the IPA from their own copy of the game. The bubble, the LiveArea, its manual and the trophies use the game's own art, (c) Epic Games.",
+      "developer": "rodingley",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "rodingley",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: iOS",
+        "changelog": "- First Release.",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5848",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/760bfa582f27205bd4a79ba8e8e415e15a001792ea50b2ce8e3b30fbda55755d.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/rodingley/infinitybladeii_vita",
+        "releasePageUrl": "https://github.com/rodingley/infinitybladeii_vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5848",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 10253809,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5848",
+          "titleId": "INBL00002"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-5747",
       "title": "Infinity Blade Vita",
       "sortTitle": "Infinity Blade Vita",
@@ -84231,7 +84583,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "deathkiller",
-        "version": "Nightly 2026-12-30 (9e9bb55)",
+        "version": "Nightly 2026-12-31 (3b7b450)",
         "categoryCode": "2",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
         "changelog": "- First Release",
@@ -84250,12 +84602,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-30 (9e9bb55)",
-          "packageSizeBytes": 10435892,
+          "version": "Nightly 2026-12-31 (3b7b450)",
+          "packageSizeBytes": 10883540,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-30T06:58:02Z",
+          "sourceUpdatedAt": "2026-12-31T17:27:01Z",
           "sourceItemId": "4909",
           "titleId": "JAZZ20000"
         }
@@ -106899,6 +107251,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5849",
+      "title": "Minecraft: Story Mode Season 2",
+      "sortTitle": "Minecraft: Story Mode Season 2",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Minecraft: Story Mode Season 2 port for PSVita.",
+      "description": "A port of Minecraft: Story Mode Season Two for the PS Vita. Currently, it is an open beta and can't get far into real gameplay.",
+      "developer": "Txs604 & LeZergan",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Txs604 & LeZergan",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5849",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/d3194a7d0381533805dd01dd7dfb7026ddb20665f592de06fb3d13bdbe2e1791.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Txs604/mcsm2-vita",
+        "releasePageUrl": "https://github.com/Txs604/mcsm2-vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5849",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 1180611,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5849",
+          "titleId": "MCSMS2001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-5469",
       "title": "Miner Dig Deep",
       "sortTitle": "Miner Dig Deep",
@@ -113824,7 +114220,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "NZP Team",
-        "version": "Nightly 2026-12-24",
+        "version": "Nightly 2027-01-01",
         "categoryCode": "1",
         "requirements": "",
         "changelog": "- First Release",
@@ -113845,12 +114241,12 @@
           "targetPlatform": "psp",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-24",
-          "packageSizeBytes": 73167111,
+          "version": "Nightly 2027-01-01",
+          "packageSizeBytes": 73169780,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "psp_apps.json",
-          "sourceUpdatedAt": "2026-12-24T19:02:39Z",
+          "sourceUpdatedAt": "2027-01-01T07:23:26Z",
           "sourceItemId": "3967",
           "titleId": "NZPO01089"
         }
@@ -113870,7 +114266,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "NZP Team",
-        "version": "Nightly 2026-12-24",
+        "version": "Nightly 2027-01-01",
         "categoryCode": "2",
         "requirements": "- Data files: extract the data archive to ux0:data/",
         "changelog": "- First Release",
@@ -113889,12 +114285,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-24",
-          "packageSizeBytes": 2934127,
+          "version": "Nightly 2027-01-01",
+          "packageSizeBytes": 2942615,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-24T19:04:56Z",
+          "sourceUpdatedAt": "2027-01-01T07:25:37Z",
           "sourceItemId": "4917",
           "titleId": "NZZMBSPTB"
         }
@@ -168579,6 +168975,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5837",
+      "title": "Reigns",
+      "sortTitle": "Reigns",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Regins for PSVita.",
+      "description": "Unofficial and free port of Reigns, the card game of Nerial published by Devolver Digital, for PS Vita. The game does not run in an emulator: its engine has been rewritten for the console, and it reads the images, sounds and texts of your Android copy.",
+      "developer": "codingt0m",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "codingt0m",
+        "version": "v.1.1.1",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: Android",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5837",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/7f2a6520119be9ccb3d2d0d7d3ed1ca606fbfd0e9cafdc7bc6db1d35955e30f4.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/codingt0m/reigns-vita",
+        "releasePageUrl": "https://github.com/codingt0m/reigns-vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5837",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.1.1",
+          "packageSizeBytes": 2082581,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5837",
+          "titleId": "RGNS00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-4870",
       "title": "ReiREM",
       "sortTitle": "ReiREM",
@@ -219578,7 +220018,7 @@
       "contentKind": "homebrew",
       "homebrew": {
         "author": "HarommelRabbid",
-        "version": "Nightly 2026-12-29",
+        "version": "Nightly 2026-12-31",
         "categoryCode": "4",
         "requirements": "- libshacccg.suprx",
         "changelog": "- First Release",
@@ -219597,12 +220037,12 @@
           "targetPlatform": "psvita",
           "region": "INT",
           "languageCodes": [],
-          "version": "Nightly 2026-12-29",
-          "packageSizeBytes": 1457534,
+          "version": "Nightly 2026-12-31",
+          "packageSizeBytes": 1587314,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-29T23:49:43Z",
+          "sourceUpdatedAt": "2026-12-31T17:25:55Z",
           "sourceItemId": "5611",
           "titleId": "VEGP00001"
         }
@@ -230083,11 +230523,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "v.1.0",
-          "packageSizeBytes": 26086113,
+          "packageSizeBytes": 26118759,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2026-12-31T06:58:14Z",
+          "sourceUpdatedAt": "2027-01-01T07:22:26Z",
           "sourceItemId": "5633",
           "titleId": "WOWV00001"
         }
@@ -232117,6 +232557,50 @@
           "sourceDataset": "psp_apps.json",
           "sourceUpdatedAt": "2007-09-24",
           "sourceItemId": "4708"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5838",
+      "title": "VUD09",
+      "sortTitle": "VUD09",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "File downloader for PSVita.",
+      "description": "VUD09 allows you to download files to the console from Google Drive, MediaFire, GitHub and Gofile. You can enter a link, scan a QR code or open a favorite.",
+      "developer": "Psdroid09",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Psdroid09",
+        "version": "v.1.0",
+        "categoryCode": "4",
+        "requirements": "",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5838",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/bc9b05d8e372de27e69ac243d5611b917d0fdc5bfa2434af67fadc93727b7dec.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Psdroid09/VUD09",
+        "releasePageUrl": "https://github.com/Psdroid09/VUD09/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5838",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 3068051,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5838",
+          "titleId": "PSDNP0001"
         }
       ]
     },
@@ -236533,6 +237017,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5850",
+      "title": "Worms 4 Mayhem",
+      "sortTitle": "Worms 4 Mayhem",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Worms 4: Mayhem for PSVita.",
+      "description": "Port of Worms 4: Mayhem (PS2) for PSVita through a custom static recompiler.",
+      "developer": "Rinnegatamante",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Rinnegatamante",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- Game Data Files: PS2",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5850",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/1562d7f08e8291c2ab5606ec8f4948c5bb7743397799da77c30537348afdeb89.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Rinnegatamante/worms-4-mayhem-vita",
+        "releasePageUrl": "https://github.com/Rinnegatamante/worms-4-mayhem-vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5850",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 7741593,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5850",
+          "titleId": "WRMF00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-5307",
       "title": "Worms Armageddon",
       "sortTitle": "Worms Armageddon",
@@ -239825,6 +240353,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5844",
+      "title": "Yo-kai Watch 2",
+      "sortTitle": "Yo-kai Watch 2",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Yo-kai Watch 2 for PSVita.",
+      "description": "Yo-kai Watch 2 (3DS) running natively on the PS Vita, tried with the European Psychic Specters. This is not an emulator: the game's code is translated to C by Clockwork, then compiled for the Vita, with a display, controls and a renderer rebuilt for a single screen.",
+      "developer": "leshamalow",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "leshamalow",
+        "version": "v.1",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: 3DS",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5844",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/a9bb444c2bd7e92bcaf20f4fbc6a93c438b9ab88fcd67dc4d3ef9464fc7590ee.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/leshamalow/yokai-watch-2-vita",
+        "releasePageUrl": "https://github.com/leshamalow/yokai-watch-2-vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5844",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1",
+          "packageSizeBytes": 1252197,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5844",
+          "titleId": "CLKW00002"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-4511",
       "title": "Yokero",
       "sortTitle": "Yokero",
@@ -240505,6 +241077,50 @@
           "sourceUpdatedAt": "2026-11-22",
           "sourceItemId": "4914",
           "titleId": "ZAND00001"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5842",
+      "title": "Zatch Bell! Mamodo Fury",
+      "sortTitle": "Zatch Bell! Mamodo Fury",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Zatch Bell! Mamodo Fury for PSVita.",
+      "description": "Zatch Bell! Mamodo Fury is a 3D arena fighting game based on the anime, known in Japan as Konjiki no Gashbell!! Gekitou! Saikyou no Mamono-tachi. A human partner reads spells from a book while the mamodo casts them, in fights against the other teams of the story.\nThis is an unofficial native PS Vita port of the Japanese PlayStation 2 version, made through static recompilation. It runs at 960x544 in widescreen, with saves. English text and voices from the US disc are optional and can be switched separately. Versus supports two players in split screen on PlayStation TV.",
+      "developer": "robin994",
+      "releaseYear": 2026,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "robin994",
+        "version": "v.1.0.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5842",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/04e77dabe464b5d22c8b0d2ce2143625ccc9819af148fbb2992db39b5553f179.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/robin994/zatchbell-vita-recomp",
+        "releasePageUrl": "https://github.com/robin994/zatchbell-vita-recomp/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5842",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0.0",
+          "packageSizeBytes": 3768323,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2026-12-31",
+          "sourceItemId": "5842",
+          "titleId": "GASHV0001"
         }
       ]
     },
@@ -406489,7 +407105,7 @@
     }
   ],
   "homebrewImport": {
-    "lastImported": "2026-12-31T12:17:14Z",
-    "recordsAdded": 5346
+    "lastImported": "2027-01-01T12:45:46Z",
+    "recordsAdded": 5360
   }
 }
