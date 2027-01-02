@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2027-01-01T12:45:46Z",
+  "generatedAt": "2027-01-02T11:26:52Z",
   "sources": [
     {
       "sourceId": "nopaystation",
       "name": "NoPayStation",
       "dataset": "PSV_GAMES",
       "url": "https://nopaystation.org/tsv/PSV_GAMES.tsv",
-      "fetchedAt": "2027-01-01T12:45:45Z",
+      "fetchedAt": "2027-01-02T11:26:51Z",
       "recordCount": 3784,
       "notes": "Metadata-only import; 44 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -16,7 +16,7 @@
       "name": "NoPayStation",
       "dataset": "PSP_GAMES",
       "url": "https://nopaystation.org/tsv/PSP_GAMES.tsv",
-      "fetchedAt": "2027-01-01T12:45:45Z",
+      "fetchedAt": "2027-01-02T11:26:51Z",
       "recordCount": 2459,
       "notes": "Metadata-only import; 4 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -25,7 +25,7 @@
       "name": "NoPayStation",
       "dataset": "PSX_GAMES",
       "url": "https://nopaystation.org/tsv/PSX_GAMES.tsv",
-      "fetchedAt": "2027-01-01T12:45:45Z",
+      "fetchedAt": "2027-01-02T11:26:51Z",
       "recordCount": 1648,
       "notes": "Metadata-only import; 20 malformed rows skipped. Package URLs, license values and digests are discarded."
     },
@@ -34,8 +34,8 @@
       "name": "VitaHomebrewDB",
       "dataset": "apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2027-01-01T12:45:46Z",
-      "recordCount": 2128,
+      "fetchedAt": "2027-01-02T11:26:52Z",
+      "recordCount": 2139,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     },
     {
@@ -43,14 +43,14 @@
       "name": "VitaHomebrewDB",
       "dataset": "psp_apps.json",
       "url": "https://github.com/DrDecki/VitaHomebrewDB",
-      "fetchedAt": "2027-01-01T12:45:46Z",
+      "fetchedAt": "2027-01-02T11:26:52Z",
       "recordCount": 3232,
       "notes": "Descriptive metadata only. Direct package URLs, payloads, checksums and hashes are excluded. Artwork is referenced from the upstream host; ownership remains with original creators. Credit VitaHomebrewDB and the original homebrew authors."
     }
   ],
   "totals": {
-    "games": 10626,
-    "releases": 13251
+    "games": 10637,
+    "releases": 13262
   },
   "games": [
     {
@@ -64537,6 +64537,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5856",
+      "title": "Futurama Vita",
+      "sortTitle": "Futurama Vita",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Futurama: The Game for PSVita.",
+      "description": "Port of Futurama: The Game for PSVita. I rebuilt the whole game in C++, one function at a time, straight from the original Xbox code. Graphics go through Direct3D 11 (translated to Vulkan on Linux). Window management, audio and input are handled via SDL3, so you can bring your keyboard or Xbox / DualShock / Switch controller.",
+      "developer": "joaopedr00000",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "joaopedr00000",
+        "version": "v.00.55-beta",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5856",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/18746b487153dc1ca3d728ce57b841b6e8faeca65a0900aa46864f73d07642c8.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/joaopedr00000/Futurama-The-Game-Vita",
+        "releasePageUrl": "https://github.com/joaopedr00000/Futurama-The-Game-Vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5856",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.00.55-beta",
+          "packageSizeBytes": 3177272,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5856",
+          "titleId": "FUTU00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-3848",
       "title": "Future-Resurrection",
       "sortTitle": "Future-Resurrection",
@@ -72536,6 +72580,50 @@
           "sourceUpdatedAt": "2026-01-11",
           "sourceItemId": "1360",
           "titleId": "CLIVE1001"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5851",
+      "title": "Gunman Clive HD Collection",
+      "sortTitle": "Gunman Clive HD Collection",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "PS Vita port of Gunman Clive HD Collection.",
+      "description": "PS Vita port of Gunman Clive HD Collection (Nintendo Switch; released in Japan as Gunman Story HD Collection), built from your own copy of the game.",
+      "developer": "usineur",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "usineur",
+        "version": "v.0.1",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: Switch",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5851",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/5d6e8166f445cd9648faafae2aded147b2fc18268074440c1c4cf7224cf8adf3.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/usineur/gchd",
+        "releasePageUrl": "https://github.com/usineur/gchd/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5851",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.1",
+          "packageSizeBytes": 1462988,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5851",
+          "titleId": "GUNMANHD1"
         }
       ]
     },
@@ -123236,6 +123324,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5857",
+      "title": "OpenBOTW Vita",
+      "sortTitle": "OpenBOTW Vita",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Engine rewrite of The Legend of Zelda: Breath of the Wild.",
+      "description": "A game engine for the PlayStation Vita, written from scratch, that plays the opening of The Legend of Zelda: Breath of the Wild from your own Wii U copy of the game. The engine draws with the Vita's own GPU (SceGxm). It is not an emulator and does not run the Wii U program. A converter on your computer reads your game files and turns them into files the Vita can load. The engine then plays the game's own world, models, animations, text, sound and scenes from those files.",
+      "developer": "j-w-i",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "j-w-i",
+        "version": "v.0.1.0",
+        "categoryCode": "2",
+        "requirements": "- Game Data Files: Wii U",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5857",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/18746b487153dc1ca3d728ce57b841b6e8faeca65a0900aa46864f73d07642c8.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/j-w-i/OpenBOTW-Vita",
+        "releasePageUrl": "https://github.com/j-w-i/OpenBOTW-Vita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5857",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.1.0",
+          "packageSizeBytes": 1944450,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5857",
+          "titleId": "OBWV00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-3023",
       "title": "OpenBricks",
       "sortTitle": "OpenBricks",
@@ -135620,6 +135752,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5853",
+      "title": "Pokemon HeartGold",
+      "sortTitle": "Pokemon HeartGold",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Pokemon Sacred Gold Plus for PSVita.",
+      "description": "Native-speed single-screen 16:9 widescreen (960×544) PlayStation Vita port of Pokemon Sacred Gold Plus, powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+      "developer": "Arfatnaik0",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Arfatnaik0",
+        "version": "v.2.0.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5853",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita",
+        "releasePageUrl": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5853",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.2.0.0",
+          "packageSizeBytes": 70840555,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5853",
+          "titleId": "PKMNHG001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-5222",
       "title": "Pokemon HeartGold",
       "sortTitle": "Pokemon HeartGold",
@@ -135805,6 +135981,50 @@
           "sourceUpdatedAt": "2014-04-17",
           "sourceItemId": "4556",
           "titleId": "POKE01738"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5852",
+      "title": "Pokemon Platinum",
+      "sortTitle": "Pokemon Platinum",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Pokemon Platinum for PSVita.",
+      "description": "Native-speed single-screen 16:9 widescreen (960Ãƒâ€”544) PlayStation Vita port of PokÃƒÂ©mon Platinum (PKMNPT001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+      "developer": "Arfatnaik0",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Arfatnaik0",
+        "version": "v.2.0.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5852",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/da70f6faa6876f86f8d49dbc4d2517f75d07d13bf13b54c12f69a73a2017e579.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita",
+        "releasePageUrl": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5852",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.2.0.0",
+          "packageSizeBytes": 107975375,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5852",
+          "titleId": "PKMNPT001"
         }
       ]
     },
@@ -139639,6 +139859,50 @@
           "sourceDataset": "psp_apps.json",
           "sourceUpdatedAt": "2011-12-09",
           "sourceItemId": "3216"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5861",
+      "title": "Project VITAnum",
+      "sortTitle": "Project VITAnum",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Pokemon Platinum for PSVita.",
+      "description": "A native PlayStation Vita (ARMv7 / VitaGL) port of PokÃ©mon Platinum with widescreen presentation, quality-of-life options, and a built-in data-driven modding framework, based on xgcModding/platinum.",
+      "developer": "hypnomalice",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "hypnomalice",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5861",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/60455c7bbff955951b3733e692076efc91643d97f55448868739b373376cc13c.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/hypnomalice/Project-VITAnum",
+        "releasePageUrl": "https://github.com/hypnomalice/Project-VITAnum/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5861",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 6503010,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5861",
+          "titleId": "VITANUM01"
         }
       ]
     },
@@ -169970,6 +170234,50 @@
           "sourceUpdatedAt": "2026-12-22T12:23:11Z",
           "sourceItemId": "1666",
           "titleId": "RESI00001"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5858",
+      "title": "Resident Evil 3",
+      "sortTitle": "Resident Evil 3",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Resident Evil 3: Nemesis for PSVita.",
+      "description": "1999 Resident Evil 3: Nemesis (GOG version) Win32 x86 static recuperpcrecomp) and vitaGLAn unofficial fan port port ported to the PlayStation Vita native ARMv7 code with hardware acceleration.",
+      "developer": "yui2yuis",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "yui2yuis",
+        "version": "v.1.0.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5858",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/5026c48a7886007fe4363c95ee14d69c464cc19b7c4c80813e3809f5ffc891b5.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/yui2yuis/re3-recomp",
+        "releasePageUrl": "https://github.com/yui2yuis/re3-recomp/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5858",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0.0",
+          "packageSizeBytes": 12749074,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5858",
+          "titleId": "RE3V00001"
         }
       ]
     },
@@ -200686,6 +200994,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5859",
+      "title": "Tales of the Abyss",
+      "sortTitle": "Tales of the Abyss",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Port of Tales of the Abuss for PSVita.",
+      "description": "A native PS Vita static recompilation port of Tales of the Abyss (US PS2, SLUS-21386), built with VitaSDK and a custom PS2 HLE/GXM graphics, audio, and input runtime.",
+      "developer": "YoGfsBf",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "YoGfsBf",
+        "version": "v.1.0.1",
+        "categoryCode": "2",
+        "requirements": "- Game Data Files: PS2",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5859",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/e606db93f8f5b4006ad5d06ada84a00c8783cb278996db9f5b79256abf37b8c7.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/YoGfsBf/ToA-Release-v1.0",
+        "releasePageUrl": "https://github.com/YoGfsBf/ToA-Release-v1.0/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5859",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0.1",
+          "packageSizeBytes": 11568363,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5859",
+          "titleId": "TOAP00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psp-2778",
       "title": "Talking Tom PSP",
       "sortTitle": "Talking Tom PSP",
@@ -225703,6 +226055,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5860",
+      "title": "VitaColors",
+      "sortTitle": "VitaColors",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Tool to change colors for the home screen.",
+      "description": "Give your PS Vita's home screen new colors, from an app on the Vita itself!",
+      "developer": "starsworldxp",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "starsworldxp",
+        "version": "v.1.0",
+        "categoryCode": "4",
+        "requirements": "",
+        "changelog": "- First Release.",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5860",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/874c11d22f4ad80f28fa978fb7e372b2e44a6939a31a9775296670071cca6ad9.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/starsworldxp/VitaColors",
+        "releasePageUrl": ""
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5860",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 508394,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5860",
+          "titleId": "VCOL00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-266",
       "title": "VitaCord",
       "sortTitle": "VitaCord",
@@ -229088,6 +229484,50 @@
       ]
     },
     {
+      "gameId": "homebrew-psvita-5855",
+      "title": "VitaSiege",
+      "sortTitle": "VitaSiege",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Engine rewrite of Dungeon Siege.",
+      "description": "VitaSiege is a newly written engine in C that reads the data files of your own copy of Dungeon Siege. It is not an emulator and contains no game files and no original game code.",
+      "developer": "Paxrisen",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "Paxrisen",
+        "version": "v.1.0",
+        "categoryCode": "2",
+        "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5855",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/e6ca531dde9514bc79061ed345b03cc522bb3fe7af365ead7d215ea64e8ac4b9.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/Paxrisen/VitaSiege",
+        "releasePageUrl": "https://github.com/Paxrisen/VitaSiege/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5855",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.1.0",
+          "packageSizeBytes": 1653593,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5855",
+          "titleId": "DSVT00001"
+        }
+      ]
+    },
+    {
       "gameId": "homebrew-psvita-4824",
       "title": "VitaSim",
       "sortTitle": "VitaSim",
@@ -229540,6 +229980,50 @@
           "sourceUpdatedAt": "2026-12-28T14:12:40Z",
           "sourceItemId": "5368",
           "titleId": "VSRF00001"
+        }
+      ]
+    },
+    {
+      "gameId": "homebrew-psvita-5854",
+      "title": "VitaSwap",
+      "sortTitle": "VitaSwap",
+      "platforms": [
+        "homebrew"
+      ],
+      "summary": "Shared Livearea layout for shared SD2Vita between consoles.",
+      "description": "VitaSwap is a utility for PS Vita on firmware 3.65 with Enso/taiHEN that keeps one shared LiveArea home-screen layout when an SD2Vita card is moved between a PCH-1000 (Fat) and a PCH-2000 (Slim). It stores icon and folder positions, including nested folder contents and hidden duplicate IDs, in a portable text layout on the card. On restore it copies the home-screen database into memory, applies the saved layout through the system SQLite in one transaction, builds a matching iconlayout.ini, and stages a replacement database for an early-boot plugin to install before SceShell opens it. An optional background worker can request automatic restore after a card swap updates the database and can save a stable layout snapshot to the card after ordinary home-screen changes. Wallpapers, page colours and per-console system-app positions are not synchronized; games, saves, licences, account data and game folders are not modified.",
+      "developer": "AirAlarm",
+      "releaseYear": 2027,
+      "contentKind": "homebrew",
+      "homebrew": {
+        "author": "AirAlarm",
+        "version": "v.0.20",
+        "categoryCode": "4",
+        "requirements": "",
+        "changelog": "- First Release",
+        "sourceCatalog": "VitaHomebrewDB",
+        "sourceCatalogEntryId": "psvita:5854",
+        "sourceCatalogUrl": "https://github.com/DrDecki/VitaHomebrewDB/blob/main/README.md",
+        "iconUrl": "https://drdecki.github.io/VitaHomebrewDB/icons/f38e25267234981b1df12532c4e2b4f8ae1d86d2fcd030ee01956b3c5c3bd4bd.png",
+        "screenshotUrls": [],
+        "sourceProjectUrl": "https://github.com/AirAlarm/vita-swap",
+        "releasePageUrl": "https://github.com/AirAlarm/vita-swap/releases"
+      },
+      "releases": [
+        {
+          "releaseId": "homebrew:psvita:5854",
+          "platform": "homebrew",
+          "targetPlatform": "psvita",
+          "region": "INT",
+          "languageCodes": [],
+          "version": "v.0.20",
+          "packageSizeBytes": 193044,
+          "requiredFirmware": "",
+          "sourceId": "vitahomebrewdb",
+          "sourceDataset": "apps.json",
+          "sourceUpdatedAt": "2027-01-01",
+          "sourceItemId": "5854",
+          "titleId": "VSWP00002"
         }
       ]
     },
@@ -230523,11 +231007,11 @@
           "region": "INT",
           "languageCodes": [],
           "version": "v.1.0",
-          "packageSizeBytes": 26118759,
+          "packageSizeBytes": 26200573,
           "requiredFirmware": "",
           "sourceId": "vitahomebrewdb",
           "sourceDataset": "apps.json",
-          "sourceUpdatedAt": "2027-01-01T07:22:26Z",
+          "sourceUpdatedAt": "2027-01-02T06:52:20Z",
           "sourceItemId": "5633",
           "titleId": "WOWV00001"
         }
@@ -407105,7 +407589,7 @@
     }
   ],
   "homebrewImport": {
-    "lastImported": "2027-01-01T12:45:46Z",
-    "recordsAdded": 5360
+    "lastImported": "2027-01-02T11:26:52Z",
+    "recordsAdded": 5371
   }
 }
